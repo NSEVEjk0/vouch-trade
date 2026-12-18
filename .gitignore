@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.vercel/
+shots/
+video/frames/
+video/qa/
+*.log
+.env
+.env.*
+!.env.example
+video/raw/
+video/prep/
+video/narration/
+video/stills/
+video/qa/
+video/meta.json
+video/captions.*

@@ -1,0 +1,69 @@
+{
+ "voice": "en-US-AndrewNeural",
+ "rate": "+4%",
+ "scenes": [
+  {
+   "id": "s0",
+   "title": "hero",
+   "kind": "still",
+   "image": "stills/hero.png",
+   "text": "Off-platform trade still runs on blind trust. An SMB importer wires thirty to fifty percent up front to an overseas supplier, with no letter of credit and no recourse. This is Vouch Trade: hold-invoice settlement for purchase orders on CKB Fiber. The importer's money stays locked in their own channel until an inspector and forwarder prove the goods. Miss the window, and the hold cancels itself while the supplier's bond pays the importer."
+  },
+  {
+   "id": "s1",
+   "title": "agent creates order",
+   "kind": "clip",
+   "clip": "raw/s1-agent-create.webm",
+   "text": "Here is a forty-thousand-dollar purchase order for two thousand USB-C chargers from Shenzhen, sourced through a Dubai agent. The agent pins the terms: thirty percent deposit, seventy percent balance, a four-Fibt supplier bond, and demo trade windows. One click creates the protected order."
+  },
+  {
+   "id": "s2",
+   "title": "accept and fund deposit",
+   "kind": "clip",
+   "clip": "raw/s2-accept-pay.webm",
+   "text": "The importer accepts. Their browser generates two secrets and sends only their hashes. Two real SHA-256 hold invoices are issued on Fiber. The importer pays the twelve-Fibt deposit. The invoice reaches Received: twelve Fibt is encumbered in the importer's channel, while the supplier's spendable balance doesn't change. Real proof of funds, not a screenshot."
+  },
+  {
+   "id": "s3",
+   "title": "inspect, seal, reveal, decrypt",
+   "kind": "clip",
+   "clip": "raw/s3-inspect-seal.webm",
+   "text": "The inspector signs a PASS certificate. The supplier's browser encrypts the inspection certificate, commercial invoice and packing list with a fresh key, and publishes only ciphertext and a signed commitment. The importer's browser verifies the attestation and commitment, then reveals R one. settle_invoice releases twelve Fibt to the supplier. The supplier releases K one, and the documents decrypt and verify in the importer's browser."
+  },
+  {
+   "id": "s4",
+   "title": "balance, B/L, shipping pack",
+   "kind": "clip",
+   "clip": "raw/s4-balance-docs.webm",
+   "text": "Thirty percent done. The importer funds the balance hold: twenty-eight Fibt locked. The forwarder signs the house B/L and telex release attestation. The supplier seals the shipping pack with a fresh key. The importer verifies, reveals R two, and settle_invoice releases twenty-eight Fibt. The B/L and telex release decrypt \u2014 and withholding R two would leave the cargo gate locked."
+  },
+  {
+   "id": "s5",
+   "title": "cargo gate release",
+   "kind": "clip",
+   "clip": "raw/s5-cargo-gate.webm",
+   "text": "The gateway verifies the balance settlement receipt: invoice Paid, payment Success, preimage matches the payment hash. The cargo gate authorizes. The forwarder releases telex and cargo, and the protected order completes."
+  },
+  {
+   "id": "s6",
+   "title": "ghost expiry and bond",
+   "kind": "ghost",
+   "clip": "raw/s6-ghost.webm",
+   "text": "Now watch failure protection. A second order misses its inspection window. At the real wall-clock deadline, cancel_invoice runs on the Received hold. The invoice becomes Cancelled, the payment fails with InvoiceCancelled, and the deposit returns to the importer \u2014 no reverse payment. The supplier's one-Fibt bond pays the importer via a real keysend."
+  },
+  {
+   "id": "s7",
+   "title": "live proof console",
+   "kind": "clip",
+   "clip": "raw/s7-proof.webm",
+   "text": "Every state is an RPC fact. The proof console publishes hold invoices, signed attestations, seal commitments, preimages, cancellation evidence, keysend bond payouts and cargo-gate receipts, with raw RPC logs and channel balance snapshots."
+  },
+  {
+   "id": "s8",
+   "title": "closing",
+   "kind": "still",
+   "image": "stills/closing.png",
+   "text": "Vouch Trade is live on CKB Pudge testnet. Open the app, inspect the proof, or run the flow yourself. Protect the money until the goods are proven."
+  }
+ ]
+}

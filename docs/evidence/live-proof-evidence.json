@@ -1,0 +1,4615 @@
+{
+ "capturedAt": "2026-12-18T02:59:33.254Z",
+ "network": {
+  "name": "CKB Pudge testnet",
+  "currency": "Fibt",
+  "fnnVersion": "0.10.1",
+  "shannonsPerUnit": 100000000,
+  "notionalUsdPerFibt": 1000
+ },
+ "channel": {
+  "at": "2026-12-18T02:59:33.254Z",
+  "payee": {
+   "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+   "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+   "state": "ChannelReady",
+   "is_public": true,
+   "enabled": true,
+   "local_balance": 23750000000,
+   "remote_balance": 16250000000,
+   "offered_tlc_balance": 0,
+   "received_tlc_balance": 0,
+   "pending_tlcs": 0
+  },
+  "payer": {
+   "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+   "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+   "state": "ChannelReady",
+   "is_public": true,
+   "enabled": true,
+   "local_balance": 16250000000,
+   "remote_balance": 23750000000,
+   "offered_tlc_balance": 0,
+   "received_tlc_balance": 0,
+   "pending_tlcs": 0
+  }
+ },
+ "counts": {
+  "orders": 7,
+  "completed": 2,
+  "active": 1,
+  "milestonesSettled": 5,
+  "milestonesHeld": 0,
+  "ghostCancels": 2,
+  "inspectionFails": 1,
+  "bondSlashes": 4,
+  "cargoGatesReleased": 2,
+  "sealedMilestones": 5
+ },
+ "orders": [
+  {
+   "id": "ord_c37bdf689376",
+   "seq": 7,
+   "agent": {
+    "handle": "dune",
+    "name": "Layla Haddad",
+    "company": "Dune Sourcing DMCC",
+    "city": "Dubai, UAE",
+    "kyb": "KYB verified (demo)",
+    "feeSharePct": 35,
+    "initials": "LH",
+    "color": "#1f5b4f",
+    "createdAt": "2026-12-18T02:32:26.423Z"
+   },
+   "title": "Ghost demo \u2014 missed inspection window",
+   "poNumber": "PO-2026-GHOST",
+   "incoterm": "FOB",
+   "goods": "1,000 \u00d7 USB-C cables \u2014 inspection ghost demo",
+   "importer": {
+    "name": "Ahmed Al-Mansoori",
+    "company": "Gulf Gadget Retail LLC",
+    "city": "Dubai, UAE",
+    "initials": "AA",
+    "kyb": "KYB verified (demo)"
+   },
+   "supplier": {
+    "id": "shenzhen",
+    "name": "Shenzhen Lumen Electronics Co.",
+    "city": "Shenzhen, China",
+    "specialties": "Consumer electronics, chargers, accessories",
+    "kyb": "KYB verified (demo)",
+    "initials": "SL",
+    "color": "#7a3b1d",
+    "createdAt": "2026-12-18T02:32:26.423Z",
+    "stats": {
+     "orders": 6,
+     "completed": 2,
+     "failed": 2,
+     "slashed": 3,
+     "sealedTotal": 5,
+     "sealedOnTime": 5
+    },
+    "nodePubkey": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53"
+   },
+   "usdTotal": 5000,
+   "totalFibt": 5,
+   "depositPct": 30,
+   "notionalUsdPerFibt": 1000,
+   "bond": {
+    "units": 1,
+    "status": "slashed",
+    "slashes": [
+     {
+      "reason": "ghost_deadline",
+      "milestoneKey": "deposit",
+      "amountUnits": 1,
+      "paymentHash": "0x4441f9bfc8be91206fcbf529d3ca9c70b40d2715a4625acab821cef6be54139c",
+      "status": "Success",
+      "feeShannons": 0,
+      "fromPubkey": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53",
+      "toPubkey": "0371a8e875ccb1e37fe3f0d038e4bb2480aa199ad5ba03246fca4a0181b9634392",
+      "at": "2026-12-18T02:40:11.383Z",
+      "node": "payee (supplier node keysend)"
+     }
+    ],
+    "attempts": 1
+   },
+   "cargoGate": {
+    "status": "locked",
+    "authorizedAt": null,
+    "releasedAt": null,
+    "releasedBy": null,
+    "receipt": null
+   },
+   "milestones": [
+    {
+     "key": "deposit",
+     "index": 0,
+     "label": "Deposit \u2014 inspected production",
+     "description": "30% deposit. Released when an inspector signs PASS and the supplier seals the production document pack (inspection certificate, commercial invoice, packing list).",
+     "usd": 2000,
+     "fibt": 2,
+     "status": "cancelled",
+     "paymentHash": "0xde4e912ad998192f8af0ddcfd9370fbe00e282e1a5ae00a0d1d5dddc04f4b205",
+     "invoiceAddress": "fibt2000000001p7vx0xr27n2gfw0pmm6vhrdqcvsdmypky50rzv96ss7t6fkyja2vx7uum5lvqpy9mrq90769zuptg9kyxe7wgy99qcyn9mjncvz3yvzxk3rzzmre3qe7rfkrttuqsq460ufs8jw64pmhnp4jy467pa6c3ez2jrhcu6mk6a826z0846xlsds3zdnnsxxdvcchnuyhzwmacvmep2tywqm9ewrjj3jqxgxylat4h36f60weusc6mp2n55r7q4djr2we2r2xzzulzv97fl5lhdc397yldafdrvk5af0xams6cx57fp9w3zx8ll8fdsp5qckyxy7azajhkf4yzzag3r6z5xy6ydlstw8q5vamzn5ghvewuvc5namr59s5rtyhzhljclhz9wlwu66fq6phzc57xyxd64kgg0cdtr3cphm5slz",
+     "invoiceStatus": "Cancelled",
+     "windowSeconds": 30,
+     "deadlineAt": 1797561610189,
+     "heldAt": 1797561580189,
+     "attestations": [],
+     "commitment": null,
+     "ciphertext": null,
+     "docTypes": [],
+     "sealedAt": null,
+     "settledAt": null,
+     "cancelledAt": 1797561610850,
+     "cancelReason": "ghost_deadline",
+     "releaseKey": null,
+     "keyReleasedAt": null,
+     "revealedPreimage": null,
+     "invoiceFinalStatus": "Cancelled",
+     "paymentFinalChecked": false,
+     "payment": {
+      "demoWallet": true,
+      "paymentHash": "0xde4e912ad998192f8af0ddcfd9370fbe00e282e1a5ae00a0d1d5dddc04f4b205",
+      "status": "Failed",
+      "startedAt": "2026-12-18T02:39:39.934Z",
+      "label": "testnet demo wallet (operator-funded node)",
+      "failedError": "InvoiceCancelled"
+     },
+     "errors": [],
+     "requiredAttestation": "inspection_pass",
+     "canReveal": false,
+     "canReleaseKey": false,
+     "keyClaimEligibleAt": null,
+     "remainingMs": null,
+     "withinDeadline": false
+    },
+    {
+     "key": "balance",
+     "index": 1,
+     "label": "Balance \u2014 shipping documents & cargo gate",
+     "description": "70% balance. Released when the forwarder signs the house B/L + telex release attestation and the supplier seals the shipping pack. The cargo gate clears only on the settlement receipt.",
+     "usd": 3000,
+     "fibt": 3,
+     "status": "cancelled",
+     "paymentHash": "0x4eb3f9c756ef58789b89a04744eff4a51bf296fe932090228186996ea5df3d6b",
+     "invoiceAddress": "fibt3000000001p7vx0xr27n2gfw0pmm6vhruntxlq3q2cfg7xxcp3895n6flnjd75zypx9vupk3e7mzzxz4yl7zyql7xqfkze66w9gwsmc0eux4ur7tg279xfyen8vpqfkh4pajdrc6ea3u0j88y5gvqdju0hf5pne47e8qrx42dc2j28k24tucr4cr7cgw5g6z5f5vxep99jma80639wxvrf9dm9t5nv5f0zrx8ct3ncyudghp7fn7wt4ldd7adsxccq29fzt0vr0ymdy7qzf5z0q8wt0fmw5nyg5l4k3pf6snkp2qxwkrwpsr00zcekzhdgallesqhfamx2j32d2s3nmm4zccdpf6vtn996uu5pj6frare6qr4en9pu9jrlqdyv0c9c7zplrdwa7wdylpjl5ry54wn9sqrk5ee02yked66wgqqna3yu",
+     "invoiceStatus": "Cancelled",
+     "windowSeconds": 60,
+     "deadlineAt": null,
+     "heldAt": null,
+     "attestations": [],
+     "commitment": null,
+     "ciphertext": null,
+     "docTypes": [],
+     "sealedAt": null,
+     "settledAt": null,
+     "cancelledAt": 1797561611115,
+     "cancelReason": "deposit_milestone_cancelled",
+     "releaseKey": null,
+     "keyReleasedAt": null,
+     "revealedPreimage": null,
+     "invoiceFinalStatus": "Cancelled",
+     "paymentFinalChecked": false,
+     "payment": {
+      "demoWallet": false,
+      "paymentHash": null,
+      "status": null
+     },
+     "errors": [],
+     "requiredAttestation": "bl_telex",
+     "canReveal": false,
+     "canReleaseKey": false,
+     "keyClaimEligibleAt": null,
+     "remainingMs": null,
+     "withinDeadline": false
+    }
+   ],
+   "releasePolicy": "30% on signed inspection PASS \u00b7 70% on attested house B/L + telex release \u00b7 cargo gate tied to Fiber settlement receipt \u00b7 missed deadline cancels the hold and pays the supplier bond",
+   "keyReleaseGraceSeconds": 60,
+   "phase": "failed",
+   "outcome": "failed",
+   "failReason": "ghost_deadline",
+   "failedAt": 1797561611115,
+   "createdAt": 1797561573551,
+   "evidence": {
+    "rpc": [
+     {
+      "at": "2026-12-18T02:39:33.551Z",
+      "node": "gateway",
+      "milestone": null,
+      "method": "order_created",
+      "params": {
+       "orderId": "ord_c37bdf689376",
+       "poNumber": "PO-2026-GHOST",
+       "supplierId": "shenzhen",
+       "usdTotal": 5000,
+       "totalFibt": 5,
+       "depositPct": 30,
+       "bondUnits": 1,
+       "inspectionWindowSeconds": 30,
+       "shippingWindowSeconds": 60
+      },
+      "result": {
+       "phase": "draft"
+      }
+     },
+     {
+      "at": "2026-12-18T02:39:36.690Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "new_invoice(hold)",
+      "params": {
+       "amount": "0xbebc200",
+       "currency": "Fibt",
+       "description": "Vouch Trade \u00b7 PO PO-2026-GHOST \u00b7 deposit \u00b7 ord_c37bdf689376",
+       "expiry": "0x127500",
+       "payment_hash": "0xde4e912ad998192f8af0ddcfd9370fbe00e282e1a5ae00a0d1d5dddc04f4b205",
+       "hash_algorithm": "sha256"
+      },
+      "result": {
+       "payment_hash": "0xde4e912ad998192f8af0ddcfd9370fbe00e282e1a5ae00a0d1d5dddc04f4b205",
+       "invoice_address_prefix": "fibt2000000001p7vx0xr27n2gfw0pmm6vhr\u2026",
+       "attrs": [
+        {
+         "description": "Vouch Trade \u00b7 PO PO-2026-GHOST \u00b7 deposit \u00b7 ord_c37bdf689376"
+        },
+        {
+         "expiry_time": "0x127500"
+        },
+        {
+         "final_htlc_minimum_expiry_delta": "0x927c00"
+        },
+        {
+         "hash_algorithm": "sha256"
+        },
+        {
+         "payee_public_key": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53"
+        }
+       ]
+      }
+     },
+     {
+      "at": "2026-12-18T02:39:36.694Z",
+      "node": "payee",
+      "milestone": "balance",
+      "method": "new_invoice(hold)",
+      "params": {
+       "amount": "0x11e1a300",
+       "currency": "Fibt",
+       "description": "Vouch Trade \u00b7 PO PO-2026-GHOST \u00b7 balance \u00b7 ord_c37bdf689376",
+       "expiry": "0x127500",
+       "payment_hash": "0x4eb3f9c756ef58789b89a04744eff4a51bf296fe932090228186996ea5df3d6b",
+       "hash_algorithm": "sha256"
+      },
+      "result": {
+       "payment_hash": "0x4eb3f9c756ef58789b89a04744eff4a51bf296fe932090228186996ea5df3d6b",
+       "invoice_address_prefix": "fibt3000000001p7vx0xr27n2gfw0pmm6vhr\u2026",
+       "attrs": [
+        {
+         "description": "Vouch Trade \u00b7 PO PO-2026-GHOST \u00b7 balance \u00b7 ord_c37bdf689376"
+        },
+        {
+         "expiry_time": "0x127500"
+        },
+        {
+         "final_htlc_minimum_expiry_delta": "0x927c00"
+        },
+        {
+         "hash_algorithm": "sha256"
+        },
+        {
+         "payee_public_key": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53"
+        }
+       ]
+      }
+     },
+     {
+      "at": "2026-12-18T02:39:39.934Z",
+      "node": "payer",
+      "milestone": "deposit",
+      "method": "send_payment(invoice)",
+      "params": {
+       "invoice_prefix": "fibt2000000001p7vx0xr27n2gfw0pmm6vhr\u2026"
+      },
+      "result": {
+       "payment_hash": "0xde4e912ad998192f8af0ddcfd9370fbe00e282e1a5ae00a0d1d5dddc04f4b205",
+       "status": "Created"
+      }
+     },
+     {
+      "at": "2026-12-18T02:39:40.189Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "get_invoice(polled)",
+      "params": {
+       "payment_hash": "0xde4e912ad998192f8af0ddcfd9370fbe00e282e1a5ae00a0d1d5dddc04f4b205"
+      },
+      "result": {
+       "status": "Received"
+      }
+     },
+     {
+      "at": "2026-12-18T02:40:10.847Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "cancel_invoice",
+      "params": {
+       "payment_hash": "0xde4e912ad998192f8af0ddcfd9370fbe00e282e1a5ae00a0d1d5dddc04f4b205",
+       "reason": "ghost_deadline"
+      },
+      "result": {
+       "ok": true,
+       "result": {
+        "invoice_address": "fibt2000000001p7vx0xr27n2gfw0pmm6vhrdqcvsdmypky50rzv96ss7t6fkyja2vx7uum5lvqpy9mrq90769zuptg9kyxe7wgy99qcyn9mjncvz3yvzxk3rzzmre3qe7rfkrttuqsq460ufs8jw64pmhnp4jy467pa6c3ez2jrhcu6mk6a826z0846xlsds3zdnnsxxdvcchnuyhzwmacvmep2tywqm9ewrjj3jqxgxylat4h36f60weusc6mp2n55r7q4djr2we2r2xzzulzv97fl5lhdc397yldafdrvk5af0xams6cx57fp9w3zx8ll8fdsp5qckyxy7azajhkf4yzzag3r6z5xy6ydlstw8q5vamzn5ghvewuvc5namr59s5rtyhzhljclhz9wlwu66fq6phzc57xyxd64kgg0cdtr3cphm5slz",
+        "invoice": {
+         "currency": "Fibt",
+         "amount": "0xbebc200",
+         "signature": "18160406041e1d021d12171609150402021d0811031a021406041a040d1f100b0e0700140c1d1b02131408170c190e1c0c1814131d1b0314051014030b041702171f12181f1702050e1f0e1c1a1a09001a01170218141e0604060d1a151608080f180d0b03111801",
+         "data": {
+          "timestamp": "0x1a28704ecf1",
+          "payment_hash": "0xde4e912ad998192f8af0ddcfd9370fbe00e282e1a5ae00a0d1d5dddc04f4b205",
+          "attrs": [
+           {
+            "description": "Vouch Trade \u00b7 PO PO-2026-GHOST \u00b7 deposit \u00b7 ord_c37bdf689376"
+           },
+           {
+            "expiry_time": "0x127500"
+           },
+           {
+            "final_htlc_minimum_expiry_delta": "0x927c00"
+           },
+           {
+            "hash_algorithm": "sha256"
+           },
+           {
+            "payee_public_key": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53"
+           }
+          ]
+         }
+        },
+        "status": "Cancelled"
+       }
+      }
+     },
+     {
+      "at": "2026-12-18T02:40:10.850Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "get_invoice(after cancel)",
+      "params": {
+       "payment_hash": "0xde4e912ad998192f8af0ddcfd9370fbe00e282e1a5ae00a0d1d5dddc04f4b205"
+      },
+      "result": {
+       "status": "Cancelled"
+      }
+     },
+     {
+      "at": "2026-12-18T02:40:11.110Z",
+      "node": "payer",
+      "milestone": "deposit",
+      "method": "get_payment(after cancel)",
+      "params": {
+       "payment_hash": "0xde4e912ad998192f8af0ddcfd9370fbe00e282e1a5ae00a0d1d5dddc04f4b205"
+      },
+      "result": {
+       "status": "Failed",
+       "failed_error": "InvoiceCancelled"
+      }
+     },
+     {
+      "at": "2026-12-18T02:40:11.115Z",
+      "node": "payee",
+      "milestone": "balance",
+      "method": "cancel_invoice(balance cleanup)",
+      "params": {
+       "payment_hash": "0x4eb3f9c756ef58789b89a04744eff4a51bf296fe932090228186996ea5df3d6b"
+      },
+      "result": {
+       "status": "Cancelled"
+      }
+     },
+     {
+      "at": "2026-12-18T02:40:11.130Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "send_payment(keysend bond)",
+      "params": {
+       "target_pubkey": "0371a8e875ccb1e37fe3f0d038e4bb2480aa199ad5ba03246fca4a0181b9634392",
+       "amount": "0x5f5e100",
+       "keysend": true,
+       "reason": "ghost_deadline"
+      },
+      "result": {
+       "payment_hash": "0x4441f9bfc8be91206fcbf529d3ca9c70b40d2715a4625acab821cef6be54139c",
+       "status": "Created"
+      }
+     },
+     {
+      "at": "2026-12-18T02:40:11.383Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "get_payment(bond)",
+      "params": {
+       "payment_hash": "0x4441f9bfc8be91206fcbf529d3ca9c70b40d2715a4625acab821cef6be54139c"
+      },
+      "result": {
+       "status": "Success",
+       "fee": "0x0",
+       "failed_error": null
+      }
+     }
+    ],
+    "balances": [
+     {
+      "label": "order created (draft)",
+      "milestone": null,
+      "at": "2026-12-18T02:39:33.554Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 23850000000,
+       "remote_balance": 16150000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 16150000000,
+       "remote_balance": 23850000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      }
+     },
+     {
+      "label": "order accepted \u2014 hold invoices Open",
+      "milestone": null,
+      "at": "2026-12-18T02:39:36.697Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 23850000000,
+       "remote_balance": 16150000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 16150000000,
+       "remote_balance": 23850000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      }
+     },
+     {
+      "label": "held (Received \u2014 funds encumbered in TLC)",
+      "milestone": "deposit",
+      "at": "2026-12-18T02:39:40.194Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 23850000000,
+       "remote_balance": 16150000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 200000000,
+       "pending_tlcs": 1
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 16150000000,
+       "remote_balance": 23850000000,
+       "offered_tlc_balance": 200000000,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      }
+     },
+     {
+      "label": "cancelled by expiry (ghost_deadline)",
+      "milestone": "deposit",
+      "at": "2026-12-18T02:40:11.113Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 23850000000,
+       "remote_balance": 16150000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 16150000000,
+       "remote_balance": 23850000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      }
+     },
+     {
+      "label": "bond slashed (ghost_deadline)",
+      "milestone": "deposit",
+      "at": "2026-12-18T02:40:11.386Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 23750000000,
+       "remote_balance": 16250000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 16250000000,
+       "remote_balance": 23750000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      }
+     }
+    ]
+   },
+   "errors": [],
+   "notional": {
+    "usdPerFibt": 1000,
+    "currency": "Fibt"
+   },
+   "links": {
+    "importer": "#/order/ord_c37bdf689376",
+    "supplierDesk": "#/order/ord_c37bdf689376/supplier",
+    "inspectorDesk": "#/order/ord_c37bdf689376/inspector",
+    "forwarderDesk": "#/order/ord_c37bdf689376/forwarder",
+    "proof": "#/proof"
+   },
+   "computed": {
+    "canAccept": false,
+    "canPayDeposit": false,
+    "canPayBalance": false,
+    "canCancel": false,
+    "bondSlashed": true
+   }
+  },
+  {
+   "id": "ord_7f405fe51f26",
+   "seq": 6,
+   "agent": {
+    "handle": "dune",
+    "name": "Layla Haddad",
+    "company": "Dune Sourcing DMCC",
+    "city": "Dubai, UAE",
+    "kyb": "KYB verified (demo)",
+    "feeSharePct": 35,
+    "initials": "LH",
+    "color": "#1f5b4f",
+    "createdAt": "2026-12-18T02:32:26.423Z"
+   },
+   "title": "2,000 USB-C GaN chargers \u2014 Q1 restock",
+   "poNumber": "PO-2026-001",
+   "incoterm": "FOB",
+   "goods": "2,000 \u00d7 65W GaN USB-C chargers, CE/FCC, retail packaging, per approved sample",
+   "importer": {
+    "name": "Ahmed Al-Mansoori",
+    "company": "Gulf Gadget Retail LLC",
+    "city": "Dubai, UAE",
+    "initials": "AA",
+    "kyb": "KYB verified (demo)"
+   },
+   "supplier": {
+    "id": "shenzhen",
+    "name": "Shenzhen Lumen Electronics Co.",
+    "city": "Shenzhen, China",
+    "specialties": "Consumer electronics, chargers, accessories",
+    "kyb": "KYB verified (demo)",
+    "initials": "SL",
+    "color": "#7a3b1d",
+    "createdAt": "2026-12-18T02:32:26.423Z",
+    "stats": {
+     "orders": 6,
+     "completed": 2,
+     "failed": 2,
+     "slashed": 3,
+     "sealedTotal": 5,
+     "sealedOnTime": 5
+    },
+    "nodePubkey": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53"
+   },
+   "usdTotal": 40000,
+   "totalFibt": 40,
+   "depositPct": 30,
+   "notionalUsdPerFibt": 1000,
+   "bond": {
+    "units": 4,
+    "status": "active",
+    "slashes": [],
+    "attempts": 0
+   },
+   "cargoGate": {
+    "status": "released",
+    "authorizedAt": 1797561539254,
+    "releasedAt": 1797561553038,
+    "releasedBy": "Omar Farouk \u00b7 Crescent Freight (demo)",
+    "receipt": {
+     "paymentHash": "0xc0acab5ffac2d0011059ba65e0081327c94ab88842c6952ce716cbbd94aa1700",
+     "preimage": "0x1c84f92a276b03dd30da767bbf868c5fa3318488c934a097db76d1352f502d95",
+     "invoiceStatus": "Paid",
+     "paymentStatus": "Success",
+     "settledAt": 1797561538988,
+     "verifiedAt": 1797561539254,
+     "settlementReceipt": "0x1c84f92a276b\u2026352f502d95"
+    }
+   },
+   "milestones": [
+    {
+     "key": "deposit",
+     "index": 0,
+     "label": "Deposit \u2014 inspected production",
+     "description": "30% deposit. Released when an inspector signs PASS and the supplier seals the production document pack (inspection certificate, commercial invoice, packing list).",
+     "usd": 12000,
+     "fibt": 12,
+     "status": "settled",
+     "paymentHash": "0xcefdc43a7d30cca37a265381f9f583da827fdd1f9119e538dfe6c1984da93b28",
+     "invoiceAddress": "fibt12000000001p7y80zr6unjgfw0pnm6vkdhqcrse9nd8f9lwd09hvus5jk4zahefcpy2zy6sq8aglyys5wv628mlxdajlcr4zwayf9vmwfdm7tr0a7u5l7y2zgf78wwydve038sj0mpr4x7g2wxp64vssptjerhvfwrenfwkn2qc65fphluq02qc6jurwnngkr9ln48hgzu0223dl2z2q4zhl864ze80yk709y4jfnt62jcfe759wjzdjrqahnykes29kdqly5xy7nqad3shar62kafhxy07w4nz7ucglsdqgtm8zfgd5ntu90qqf8fzlj4h82gtrpg4yeleuywz9retc9zhrua58t3gwvum9d5f7vvr8n8rfj78559w23dev92ky3qql00yy3g660c7na6ler03c48dshx8ltzdm0rteqq88h728",
+     "invoiceStatus": "Paid",
+     "windowSeconds": 600,
+     "deadlineAt": 1797562084709,
+     "heldAt": 1797561484709,
+     "attestations": [
+      {
+       "id": "att_f533d486",
+       "type": "inspection_pass",
+       "role": "inspector",
+       "signerName": "Tariq Aziz \u00b7 Meridian Inspection (demo)",
+       "verdict": "PASS",
+       "data": {
+        "checklist": {
+         "Quantity matches PO": true,
+         "Quality and specs match approved sample": true,
+         "Packaging and labeling pass": true,
+         "Geotagged photos and measurements captured": true
+        },
+        "notes": "Visual and functional check on AQL 2.5 sample. All 125 sampled units passed; serial range verified against the packing list.",
+        "inspectedAt": "2026-12-18T02:38:12.261Z"
+       },
+       "dataHash": "0x0f0d3df87ac1e5c8cc066f64f0bbd9520379f545e19c0c4d095d8f6784af295c",
+       "payload": "vouch-trade:attestation:v1|ord_7f405fe51f26|deposit|inspection_pass|PASS|0x0f0d3df87ac1e5c8cc066f64f0bbd9520379f545e19c0c4d095d8f6784af295c|2026-12-18T02:38:12.347Z",
+       "signature": "0sIWygTuhDfa48+75O0FHpk0+YPmxSaZ4teIEsnc2HKA8lZtyBxKGueTyhTplhnoFjNcG4fsgmn2Fe4fiPnIhA==",
+       "publicKeySpkiB64": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEi/0pM1uW3XwsuMq8LVXn/GBXDtssGfQvH0n2M8tJD7xmtvZ571lPwtyVI3AKf2w2IhgNE8CYlv2R7pct//vWtw==",
+       "alg": "ECDSA-P256-SHA256",
+       "at": "2026-12-18T02:38:12.347Z",
+       "orderId": "ord_7f405fe51f26",
+       "msKey": "deposit"
+      }
+     ],
+     "commitment": {
+      "alg": "ECDSA-P256-SHA256",
+      "payload": "vouch-trade:seal-commitment:v1|ord_7f405fe51f26|deposit|0xfb50321150cb7cca46cab18e047b50a5dfdbaf3ccfc602fac275300c58f20263|0xa1ae961a27ad3b7126ac1121d6d4003ecfbeec0fd45e2ae9be8d1f45e70900bc|0x07a35cb2f306b36fe46132d09d0da5178a171d7380b8c0676699f9a101b26055|0x363e3baf3db3cf411fed1b23036fdd5088a0fa6f3da53151ffcfa60db4ea47d8|2026-12-18T02:38:18.901Z",
+      "signature": "1L/QYMeoyWJYsQvrmKVN4tFqDPYlZa964GskwmTwRAtBZwcYU/9GLw+/DgMLlc3I1U8K30qOZgcWp0nPYDrLbw==",
+      "publicKeySpkiB64": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEi/0pM1uW3XwsuMq8LVXn/GBXDtssGfQvH0n2M8tJD7xmtvZ571lPwtyVI3AKf2w2IhgNE8CYlv2R7pct//vWtw==",
+      "ciphertextHash": "0xfb50321150cb7cca46cab18e047b50a5dfdbaf3ccfc602fac275300c58f20263",
+      "hK": "0xa1ae961a27ad3b7126ac1121d6d4003ecfbeec0fd45e2ae9be8d1f45e70900bc",
+      "attestationsDigest": "0x07a35cb2f306b36fe46132d09d0da5178a171d7380b8c0676699f9a101b26055",
+      "docsDigest": "0x363e3baf3db3cf411fed1b23036fdd5088a0fa6f3da53151ffcfa60db4ea47d8",
+      "docTypes": [
+       "Inspection certificate",
+       "Commercial invoice",
+       "Packing list"
+      ],
+      "committedAt": "2026-12-18T02:38:18.901Z"
+     },
+     "ciphertext": {
+      "ciphertextB64": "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",
+      "ivB64": "fCsBeAYCTbLSFene",
+      "bytes": 2342
+     },
+     "docTypes": [
+      "Inspection certificate",
+      "Commercial invoice",
+      "Packing list"
+     ],
+     "sealedAt": 1797561498901,
+     "settledAt": 1797561508064,
+     "cancelledAt": null,
+     "cancelReason": null,
+     "releaseKey": "0x019588daa45f6d40f7dfae977be620cc9c7f396d1fc697052a012504e538f59c",
+     "keyReleasedAt": 1797561512131,
+     "revealedPreimage": "0x22ef917d7aadc6692b55c69993519382f8e739abbfb6bfe851f56b6497f01a81",
+     "invoiceFinalStatus": "Paid",
+     "paymentFinalChecked": true,
+     "payment": {
+      "demoWallet": true,
+      "paymentHash": "0xcefdc43a7d30cca37a265381f9f583da827fdd1f9119e538dfe6c1984da93b28",
+      "status": "Success",
+      "startedAt": "2026-12-18T02:38:04.454Z",
+      "label": "testnet demo wallet (operator-funded node)",
+      "preimage": "0x22ef917d7aadc6692b55c69993519382f8e739abbfb6bfe851f56b6497f01a81",
+      "feeShannons": 0
+     },
+     "errors": [],
+     "requiredAttestation": "inspection_pass",
+     "canReveal": false,
+     "canReleaseKey": false,
+     "keyClaimEligibleAt": null,
+     "remainingMs": null,
+     "withinDeadline": false
+    },
+    {
+     "key": "balance",
+     "index": 1,
+     "label": "Balance \u2014 shipping documents & cargo gate",
+     "description": "70% balance. Released when the forwarder signs the house B/L + telex release attestation and the supplier seals the shipping pack. The cargo gate clears only on the settlement receipt.",
+     "usd": 28000,
+     "fibt": 28,
+     "status": "settled",
+     "paymentHash": "0xc0acab5ffac2d0011059ba65e0081327c94ab88842c6952ce716cbbd94aa1700",
+     "invoiceAddress": "fibt28000000001p7y80zr6unjgfw0pnm6vkwkm8a550q98f9lwd0p5zwmsa58z5ruwlfm074egy2squqwa8hnlrap9kyvw56yepj8ffhcq0jxk5qt797f2djnvpwyk9glg5vrkl60lvrmlraczd34t95cuxvz8hkm8ujg4rmnm882s5z0tvreplejas3ywgkenkkjxnazejk6p94t2pxq9u7pwcl4pd65hpsnjw78gkn628r0ylgr3uamd362cne353snvmvtrd7d5v8t8hv4wjx995ydhrhuqdqkry2ta5dcs3qtd5jjesy5janjak7p30dn0qlsh670uueudc8y3rlrcrel0zddwfr4yphwzwuu0uh57cyt4v67p849x78a8tuu3n2rr3jpjvpvu3a5uw748jrw3p3shfw5ke680f3vsq0ehrzt",
+     "invoiceStatus": "Paid",
+     "windowSeconds": 900,
+     "deadlineAt": 1797562421582,
+     "heldAt": 1797561521582,
+     "attestations": [
+      {
+       "id": "att_4afdaeeb",
+       "type": "bl_telex",
+       "role": "forwarder",
+       "signerName": "Omar Farouk \u00b7 Crescent Freight (demo)",
+       "verdict": "SIGNED",
+       "data": {
+        "blNumber": "COSU6389471120",
+        "vessel": "MSC ARIES",
+        "voyage": "V.042E",
+        "portOfLoading": "Yantian, Shenzhen",
+        "portOfDischarge": "Jebel Ali, Dubai",
+        "containers": "1 \u00d7 40'HQ \u00b7 MSKU7741203",
+        "telexRelease": "Authorized on verified balance settlement receipt",
+        "attestedAt": "2026-12-18T02:38:46.898Z"
+       },
+       "dataHash": "0x138919660a63ea36f7d9c01c1e9c43f32a4315cd9cb323df723190ac9a6c280c",
+       "payload": "vouch-trade:attestation:v1|ord_7f405fe51f26|balance|bl_telex|SIGNED|0x138919660a63ea36f7d9c01c1e9c43f32a4315cd9cb323df723190ac9a6c280c|2026-12-18T02:38:46.978Z",
+       "signature": "3QyPJUMqwezd31NxViDH/9lGguCwSkF8k6j4uvk8ByLUZd9tFf9KxxJpp9bfAmwD+in3uyMdsrXiIlr2qjaoiQ==",
+       "publicKeySpkiB64": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEi/0pM1uW3XwsuMq8LVXn/GBXDtssGfQvH0n2M8tJD7xmtvZ571lPwtyVI3AKf2w2IhgNE8CYlv2R7pct//vWtw==",
+       "alg": "ECDSA-P256-SHA256",
+       "at": "2026-12-18T02:38:46.978Z",
+       "orderId": "ord_7f405fe51f26",
+       "msKey": "balance"
+      }
+     ],
+     "commitment": {
+      "alg": "ECDSA-P256-SHA256",
+      "payload": "vouch-trade:seal-commitment:v1|ord_7f405fe51f26|balance|0x5fb01377e765a342ece626363f0be4a3e236819d17ff12c9a46289dbc20fb154|0x0a001ac512eb7e6b72cd0c0ecc44ab17526c80f5063c2150dd886552186f9d10|0x2a823bae267e24e89dc5b027c3a7f6c12efcc371796f0ee692d40ca8fd641277|0x072998d0adfd0d11703930e90c9bbbd1e2e9a5f3da895e7137a56fa75ed3174c|2026-12-18T02:38:51.977Z",
+      "signature": "he7tMKbURIQO8Ds4CLd72nhNhzZ0KWB5XF8FVVOlCkwZJ3Jav4Qx7tAfS/NxkII8pkG/zbq08Mu2Uw9M2tnIgw==",
+      "publicKeySpkiB64": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEi/0pM1uW3XwsuMq8LVXn/GBXDtssGfQvH0n2M8tJD7xmtvZ571lPwtyVI3AKf2w2IhgNE8CYlv2R7pct//vWtw==",
+      "ciphertextHash": "0x5fb01377e765a342ece626363f0be4a3e236819d17ff12c9a46289dbc20fb154",
+      "hK": "0x0a001ac512eb7e6b72cd0c0ecc44ab17526c80f5063c2150dd886552186f9d10",
+      "attestationsDigest": "0x2a823bae267e24e89dc5b027c3a7f6c12efcc371796f0ee692d40ca8fd641277",
+      "docsDigest": "0x072998d0adfd0d11703930e90c9bbbd1e2e9a5f3da895e7137a56fa75ed3174c",
+      "docTypes": [
+       "House Bill of Lading",
+       "Telex release",
+       "Commercial invoice"
+      ],
+      "committedAt": "2026-12-18T02:38:51.977Z"
+     },
+     "ciphertext": {
+      "ciphertextB64": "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",
+      "ivB64": "nostDlSWKph3IUb1",
+      "bytes": 2166
+     },
+     "docTypes": [
+      "House Bill of Lading",
+      "Telex release",
+      "Commercial invoice"
+     ],
+     "sealedAt": 1797561531977,
+     "settledAt": 1797561538988,
+     "cancelledAt": null,
+     "cancelReason": null,
+     "releaseKey": "0x45d59d97a27e2be5ed9635b61a37cabac3772b5d3841fb5126399c8c1c01e94d",
+     "keyReleasedAt": 1797561543051,
+     "revealedPreimage": "0x1c84f92a276b03dd30da767bbf868c5fa3318488c934a097db76d1352f502d95",
+     "invoiceFinalStatus": "Paid",
+     "paymentFinalChecked": true,
+     "payment": {
+      "demoWallet": true,
+      "paymentHash": "0xc0acab5ffac2d0011059ba65e0081327c94ab88842c6952ce716cbbd94aa1700",
+      "status": "Success",
+      "startedAt": "2026-12-18T02:38:41.329Z",
+      "label": "testnet demo wallet (operator-funded node)",
+      "preimage": "0x1c84f92a276b03dd30da767bbf868c5fa3318488c934a097db76d1352f502d95",
+      "feeShannons": 0
+     },
+     "errors": [],
+     "requiredAttestation": "bl_telex",
+     "canReveal": false,
+     "canReleaseKey": false,
+     "keyClaimEligibleAt": null,
+     "remainingMs": null,
+     "withinDeadline": false
+    }
+   ],
+   "releasePolicy": "30% on signed inspection PASS \u00b7 70% on attested house B/L + telex release \u00b7 cargo gate tied to Fiber settlement receipt \u00b7 missed deadline cancels the hold and pays the supplier bond",
+   "keyReleaseGraceSeconds": 60,
+   "phase": "completed",
+   "outcome": null,
+   "failReason": null,
+   "failedAt": null,
+   "createdAt": 1797561472832,
+   "evidence": {
+    "rpc": [
+     {
+      "at": "2026-12-18T02:37:52.832Z",
+      "node": "gateway",
+      "milestone": null,
+      "method": "order_created",
+      "params": {
+       "orderId": "ord_7f405fe51f26",
+       "poNumber": "PO-2026-001",
+       "supplierId": "shenzhen",
+       "usdTotal": 40000,
+       "totalFibt": 40,
+       "depositPct": 30,
+       "bondUnits": 4,
+       "inspectionWindowSeconds": 600,
+       "shippingWindowSeconds": 900
+      },
+      "result": {
+       "phase": "draft"
+      }
+     },
+     {
+      "at": "2026-12-18T02:38:00.005Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "new_invoice(hold)",
+      "params": {
+       "amount": "0x47868c00",
+       "currency": "Fibt",
+       "description": "Vouch Trade \u00b7 PO PO-2026-001 \u00b7 deposit \u00b7 ord_7f405fe51f26",
+       "expiry": "0x127500",
+       "payment_hash": "0xcefdc43a7d30cca37a265381f9f583da827fdd1f9119e538dfe6c1984da93b28",
+       "hash_algorithm": "sha256"
+      },
+      "result": {
+       "payment_hash": "0xcefdc43a7d30cca37a265381f9f583da827fdd1f9119e538dfe6c1984da93b28",
+       "invoice_address_prefix": "fibt12000000001p7y80zr6unjgfw0pnm6vk\u2026",
+       "attrs": [
+        {
+         "description": "Vouch Trade \u00b7 PO PO-2026-001 \u00b7 deposit \u00b7 ord_7f405fe51f26"
+        },
+        {
+         "expiry_time": "0x127500"
+        },
+        {
+         "final_htlc_minimum_expiry_delta": "0x927c00"
+        },
+        {
+         "hash_algorithm": "sha256"
+        },
+        {
+         "payee_public_key": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53"
+        }
+       ]
+      }
+     },
+     {
+      "at": "2026-12-18T02:38:00.013Z",
+      "node": "payee",
+      "milestone": "balance",
+      "method": "new_invoice(hold)",
+      "params": {
+       "amount": "0xa6e49c00",
+       "currency": "Fibt",
+       "description": "Vouch Trade \u00b7 PO PO-2026-001 \u00b7 balance \u00b7 ord_7f405fe51f26",
+       "expiry": "0x127500",
+       "payment_hash": "0xc0acab5ffac2d0011059ba65e0081327c94ab88842c6952ce716cbbd94aa1700",
+       "hash_algorithm": "sha256"
+      },
+      "result": {
+       "payment_hash": "0xc0acab5ffac2d0011059ba65e0081327c94ab88842c6952ce716cbbd94aa1700",
+       "invoice_address_prefix": "fibt28000000001p7y80zr6unjgfw0pnm6vk\u2026",
+       "attrs": [
+        {
+         "description": "Vouch Trade \u00b7 PO PO-2026-001 \u00b7 balance \u00b7 ord_7f405fe51f26"
+        },
+        {
+         "expiry_time": "0x127500"
+        },
+        {
+         "final_htlc_minimum_expiry_delta": "0x927c00"
+        },
+        {
+         "hash_algorithm": "sha256"
+        },
+        {
+         "payee_public_key": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53"
+        }
+       ]
+      }
+     },
+     {
+      "at": "2026-12-18T02:38:04.454Z",
+      "node": "payer",
+      "milestone": "deposit",
+      "method": "send_payment(invoice)",
+      "params": {
+       "invoice_prefix": "fibt12000000001p7y80zr6unjgfw0pnm6vk\u2026"
+      },
+      "result": {
+       "payment_hash": "0xcefdc43a7d30cca37a265381f9f583da827fdd1f9119e538dfe6c1984da93b28",
+       "status": "Created"
+      }
+     },
+     {
+      "at": "2026-12-18T02:38:04.709Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "get_invoice(polled)",
+      "params": {
+       "payment_hash": "0xcefdc43a7d30cca37a265381f9f583da827fdd1f9119e538dfe6c1984da93b28"
+      },
+      "result": {
+       "status": "Received"
+      }
+     },
+     {
+      "at": "2026-12-18T02:38:12.348Z",
+      "node": "gateway",
+      "milestone": "deposit",
+      "method": "sign_attestation(inspection_pass)",
+      "params": {
+       "orderId": "ord_7f405fe51f26",
+       "msKey": "deposit",
+       "type": "inspection_pass",
+       "verdict": "PASS",
+       "dataHash": "0x0f0d3df87ac1e5c8cc066f64f0bbd9520379f545e19c0c4d095d8f6784af295c",
+       "signerName": "Tariq Aziz \u00b7 Meridian Inspection (demo)"
+      },
+      "result": {
+       "attestationId": "att_f533d486",
+       "signature_prefix": "0sIWygTuhDfa48+75O0FHpk0\u2026"
+      }
+     },
+     {
+      "at": "2026-12-18T02:38:18.901Z",
+      "node": "gateway",
+      "milestone": "deposit",
+      "method": "seal_commitment(deposit)",
+      "params": {
+       "orderId": "ord_7f405fe51f26",
+       "msKey": "deposit",
+       "ciphertextHash": "0xfb50321150cb7cca46cab18e047b50a5dfdbaf3ccfc602fac275300c58f20263",
+       "hK": "0xa1ae961a27ad3b7126ac1121d6d4003ecfbeec0fd45e2ae9be8d1f45e70900bc",
+       "attestationsDigest": "0x07a35cb2f306b36fe46132d09d0da5178a171d7380b8c0676699f9a101b26055",
+       "docsDigest": "0x363e3baf3db3cf411fed1b23036fdd5088a0fa6f3da53151ffcfa60db4ea47d8",
+       "docTypes": [
+        "Inspection certificate",
+        "Commercial invoice",
+        "Packing list"
+       ],
+       "committedAt": "2026-12-18T02:38:18.901Z"
+      },
+      "result": {
+       "signature_prefix": "1L/QYMeoyWJYsQvrmKVN4tFq\u2026",
+       "alg": "ECDSA-P256-SHA256"
+      }
+     },
+     {
+      "at": "2026-12-18T02:38:28.064Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "settle_invoice",
+      "params": {
+       "payment_hash": "0xcefdc43a7d30cca37a265381f9f583da827fdd1f9119e538dfe6c1984da93b28",
+       "payment_preimage": "0x22ef917d7aadc6692b55c69993519382f8e739abbfb6bfe851f56b6497f01a81"
+      },
+      "result": {
+       "ok": true,
+       "result": {}
+      }
+     },
+     {
+      "at": "2026-12-18T02:38:28.306Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "get_invoice(settled)",
+      "params": {
+       "payment_hash": "0xcefdc43a7d30cca37a265381f9f583da827fdd1f9119e538dfe6c1984da93b28"
+      },
+      "result": {
+       "status": "Paid"
+      }
+     },
+     {
+      "at": "2026-12-18T02:38:28.306Z",
+      "node": "payer",
+      "milestone": "deposit",
+      "method": "get_payment(settled)",
+      "params": {
+       "payment_hash": "0xcefdc43a7d30cca37a265381f9f583da827fdd1f9119e538dfe6c1984da93b28"
+      },
+      "result": {
+       "status": "Success",
+       "preimage": "0x22ef917d7aadc6692b55c69993519382f8e739abbfb6bfe851f56b6497f01a81"
+      }
+     },
+     {
+      "at": "2026-12-18T02:38:28.324Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "get_invoice(settled)",
+      "params": {
+       "payment_hash": "0xcefdc43a7d30cca37a265381f9f583da827fdd1f9119e538dfe6c1984da93b28"
+      },
+      "result": {
+       "status": "Paid"
+      }
+     },
+     {
+      "at": "2026-12-18T02:38:28.324Z",
+      "node": "payer",
+      "milestone": "deposit",
+      "method": "get_payment(settled)",
+      "params": {
+       "payment_hash": "0xcefdc43a7d30cca37a265381f9f583da827fdd1f9119e538dfe6c1984da93b28"
+      },
+      "result": {
+       "status": "Success",
+       "preimage": "0x22ef917d7aadc6692b55c69993519382f8e739abbfb6bfe851f56b6497f01a81"
+      }
+     },
+     {
+      "at": "2026-12-18T02:38:32.131Z",
+      "node": "gateway",
+      "milestone": "deposit",
+      "method": "release_key(deposit)",
+      "params": {
+       "orderId": "ord_7f405fe51f26",
+       "msKey": "deposit",
+       "hK": "0xa1ae961a27ad3b7126ac1121d6d4003ecfbeec0fd45e2ae9be8d1f45e70900bc"
+      },
+      "result": {
+       "ok": true,
+       "releasedAt": "2026-12-18T02:38:32.131Z"
+      }
+     },
+     {
+      "at": "2026-12-18T02:38:41.329Z",
+      "node": "payer",
+      "milestone": "balance",
+      "method": "send_payment(invoice)",
+      "params": {
+       "invoice_prefix": "fibt28000000001p7y80zr6unjgfw0pnm6vk\u2026"
+      },
+      "result": {
+       "payment_hash": "0xc0acab5ffac2d0011059ba65e0081327c94ab88842c6952ce716cbbd94aa1700",
+       "status": "Created"
+      }
+     },
+     {
+      "at": "2026-12-18T02:38:41.582Z",
+      "node": "payee",
+      "milestone": "balance",
+      "method": "get_invoice(polled)",
+      "params": {
+       "payment_hash": "0xc0acab5ffac2d0011059ba65e0081327c94ab88842c6952ce716cbbd94aa1700"
+      },
+      "result": {
+       "status": "Received"
+      }
+     },
+     {
+      "at": "2026-12-18T02:38:46.979Z",
+      "node": "gateway",
+      "milestone": "balance",
+      "method": "sign_attestation(bl_telex)",
+      "params": {
+       "orderId": "ord_7f405fe51f26",
+       "msKey": "balance",
+       "type": "bl_telex",
+       "verdict": "SIGNED",
+       "dataHash": "0x138919660a63ea36f7d9c01c1e9c43f32a4315cd9cb323df723190ac9a6c280c",
+       "signerName": "Omar Farouk \u00b7 Crescent Freight (demo)"
+      },
+      "result": {
+       "attestationId": "att_4afdaeeb",
+       "signature_prefix": "3QyPJUMqwezd31NxViDH/9lG\u2026"
+      }
+     },
+     {
+      "at": "2026-12-18T02:38:51.977Z",
+      "node": "gateway",
+      "milestone": "balance",
+      "method": "seal_commitment(balance)",
+      "params": {
+       "orderId": "ord_7f405fe51f26",
+       "msKey": "balance",
+       "ciphertextHash": "0x5fb01377e765a342ece626363f0be4a3e236819d17ff12c9a46289dbc20fb154",
+       "hK": "0x0a001ac512eb7e6b72cd0c0ecc44ab17526c80f5063c2150dd886552186f9d10",
+       "attestationsDigest": "0x2a823bae267e24e89dc5b027c3a7f6c12efcc371796f0ee692d40ca8fd641277",
+       "docsDigest": "0x072998d0adfd0d11703930e90c9bbbd1e2e9a5f3da895e7137a56fa75ed3174c",
+       "docTypes": [
+        "House Bill of Lading",
+        "Telex release",
+        "Commercial invoice"
+       ],
+       "committedAt": "2026-12-18T02:38:51.977Z"
+      },
+      "result": {
+       "signature_prefix": "he7tMKbURIQO8Ds4CLd72nhN\u2026",
+       "alg": "ECDSA-P256-SHA256"
+      }
+     },
+     {
+      "at": "2026-12-18T02:38:58.988Z",
+      "node": "payee",
+      "milestone": "balance",
+      "method": "settle_invoice",
+      "params": {
+       "payment_hash": "0xc0acab5ffac2d0011059ba65e0081327c94ab88842c6952ce716cbbd94aa1700",
+       "payment_preimage": "0x1c84f92a276b03dd30da767bbf868c5fa3318488c934a097db76d1352f502d95"
+      },
+      "result": {
+       "ok": true,
+       "result": {}
+      }
+     },
+     {
+      "at": "2026-12-18T02:38:59.247Z",
+      "node": "payee",
+      "milestone": "balance",
+      "method": "get_invoice(settled)",
+      "params": {
+       "payment_hash": "0xc0acab5ffac2d0011059ba65e0081327c94ab88842c6952ce716cbbd94aa1700"
+      },
+      "result": {
+       "status": "Paid"
+      }
+     },
+     {
+      "at": "2026-12-18T02:38:59.247Z",
+      "node": "payer",
+      "milestone": "balance",
+      "method": "get_payment(settled)",
+      "params": {
+       "payment_hash": "0xc0acab5ffac2d0011059ba65e0081327c94ab88842c6952ce716cbbd94aa1700"
+      },
+      "result": {
+       "status": "Success",
+       "preimage": "0x1c84f92a276b03dd30da767bbf868c5fa3318488c934a097db76d1352f502d95"
+      }
+     },
+     {
+      "at": "2026-12-18T02:38:59.254Z",
+      "node": "gateway",
+      "milestone": "balance",
+      "method": "cargo_gate_authorized",
+      "params": {
+       "orderId": "ord_7f405fe51f26",
+       "paymentHash": "0xc0acab5ffac2d0011059ba65e0081327c94ab88842c6952ce716cbbd94aa1700",
+       "invoiceStatus": "Paid",
+       "paymentStatus": "Success",
+       "preimageHashCheck": "passed"
+      },
+      "result": {
+       "authorizedAt": "2026-12-18T02:38:59.254Z"
+      }
+     },
+     {
+      "at": "2026-12-18T02:39:03.051Z",
+      "node": "gateway",
+      "milestone": "balance",
+      "method": "release_key(balance)",
+      "params": {
+       "orderId": "ord_7f405fe51f26",
+       "msKey": "balance",
+       "hK": "0x0a001ac512eb7e6b72cd0c0ecc44ab17526c80f5063c2150dd886552186f9d10"
+      },
+      "result": {
+       "ok": true,
+       "releasedAt": "2026-12-18T02:39:03.051Z"
+      }
+     },
+     {
+      "at": "2026-12-18T02:39:13.038Z",
+      "node": "gateway",
+      "milestone": null,
+      "method": "telex_and_cargo_released",
+      "params": {
+       "orderId": "ord_7f405fe51f26",
+       "paymentHash": "0xc0acab5ffac2d0011059ba65e0081327c94ab88842c6952ce716cbbd94aa1700",
+       "signer": "Omar Farouk \u00b7 Crescent Freight (demo)",
+       "settlementReceipt": "0x1c84f92a276b\u2026352f502d95"
+      },
+      "result": {
+       "releasedAt": "2026-12-18T02:39:13.038Z"
+      }
+     }
+    ],
+    "balances": [
+     {
+      "label": "order created (draft)",
+      "milestone": null,
+      "at": "2026-12-18T02:37:52.837Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 19850000000,
+       "remote_balance": 20150000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 20150000000,
+       "remote_balance": 19850000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      }
+     },
+     {
+      "label": "order accepted \u2014 hold invoices Open",
+      "milestone": null,
+      "at": "2026-12-18T02:38:00.019Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 19850000000,
+       "remote_balance": 20150000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 20150000000,
+       "remote_balance": 19850000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      }
+     },
+     {
+      "label": "held (Received \u2014 funds encumbered in TLC)",
+      "milestone": "deposit",
+      "at": "2026-12-18T02:38:04.712Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 19850000000,
+       "remote_balance": 20150000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 1200000000,
+       "pending_tlcs": 1
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 20150000000,
+       "remote_balance": 19850000000,
+       "offered_tlc_balance": 1200000000,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      }
+     },
+     {
+      "label": "settled (Paid \u2014 deposit released)",
+      "milestone": "deposit",
+      "at": "2026-12-18T02:38:28.325Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 21050000000,
+       "remote_balance": 18950000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 18950000000,
+       "remote_balance": 21050000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      }
+     },
+     {
+      "label": "held (Received \u2014 funds encumbered in TLC)",
+      "milestone": "balance",
+      "at": "2026-12-18T02:38:41.584Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 21050000000,
+       "remote_balance": 18950000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 2800000000,
+       "pending_tlcs": 1
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 18950000000,
+       "remote_balance": 21050000000,
+       "offered_tlc_balance": 2800000000,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      }
+     },
+     {
+      "label": "settled (Paid \u2014 balance released)",
+      "milestone": "balance",
+      "at": "2026-12-18T02:38:59.253Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 23850000000,
+       "remote_balance": 16150000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 16150000000,
+       "remote_balance": 23850000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      }
+     }
+    ]
+   },
+   "errors": [],
+   "notional": {
+    "usdPerFibt": 1000,
+    "currency": "Fibt"
+   },
+   "links": {
+    "importer": "#/order/ord_7f405fe51f26",
+    "supplierDesk": "#/order/ord_7f405fe51f26/supplier",
+    "inspectorDesk": "#/order/ord_7f405fe51f26/inspector",
+    "forwarderDesk": "#/order/ord_7f405fe51f26/forwarder",
+    "proof": "#/proof"
+   },
+   "computed": {
+    "canAccept": false,
+    "canPayDeposit": false,
+    "canPayBalance": false,
+    "canCancel": false,
+    "bondSlashed": false
+   }
+  },
+  {
+   "id": "ord_6b1413bad2a5",
+   "seq": 5,
+   "agent": {
+    "handle": "dune",
+    "name": "Layla Haddad",
+    "company": "Dune Sourcing DMCC",
+    "city": "Dubai, UAE",
+    "kyb": "KYB verified (demo)",
+    "feeSharePct": 35,
+    "initials": "LH",
+    "color": "#1f5b4f",
+    "createdAt": "2026-12-18T02:32:26.423Z"
+   },
+   "title": "Invariant test order",
+   "poNumber": "PO-2026-INV",
+   "incoterm": "FOB",
+   "goods": "Invariant checks",
+   "importer": {
+    "name": "Invariant Importer",
+    "company": "Test LLC",
+    "city": "Dubai, UAE",
+    "initials": "II",
+    "kyb": "KYB verified (demo)"
+   },
+   "supplier": {
+    "id": "shenzhen",
+    "name": "Shenzhen Lumen Electronics Co.",
+    "city": "Shenzhen, China",
+    "specialties": "Consumer electronics, chargers, accessories",
+    "kyb": "KYB verified (demo)",
+    "initials": "SL",
+    "color": "#7a3b1d",
+    "createdAt": "2026-12-18T02:32:26.423Z",
+    "stats": {
+     "orders": 6,
+     "completed": 2,
+     "failed": 2,
+     "slashed": 3,
+     "sealedTotal": 5,
+     "sealedOnTime": 5
+    },
+    "nodePubkey": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53"
+   },
+   "usdTotal": 5000,
+   "totalFibt": 5,
+   "depositPct": 30,
+   "notionalUsdPerFibt": 1000,
+   "bond": {
+    "units": 1,
+    "status": "active",
+    "slashes": [],
+    "attempts": 0
+   },
+   "cargoGate": {
+    "status": "locked",
+    "authorizedAt": null,
+    "releasedAt": null,
+    "releasedBy": null,
+    "receipt": null
+   },
+   "milestones": [
+    {
+     "key": "deposit",
+     "index": 0,
+     "label": "Deposit \u2014 inspected production",
+     "description": "30% deposit. Released when an inspector signs PASS and the supplier seals the production document pack (inspection certificate, commercial invoice, packing list).",
+     "usd": 2000,
+     "fibt": 2,
+     "status": "cancelled",
+     "paymentHash": "0x6fb2c54435d1c79e75a91c013cb54b646194caff93ee7da4e38fb86e772be1f5",
+     "invoiceAddress": "fibt2000000001p7y80zr6unjgfw0pnm6vkxtr82wrprw353lmsv9qsmky46gw37jyhrhsm6zr9kwgc7mjuhr74nmw6926dsswp9tpkzwwvmlxvfmqy9vfg458lu69ra34a6pufs5yyg7ggl5x498dmkwn76shtyv73p9a0grd7a7xqdteruux4qv5a205ymt2mw8wfhamall7cfh8qu8mjaqmgtzvkk0qfsfdgm5e5kfcsmpft9v5vlx2jwdvqazrxpu7x4k3gchnyy57fjwxzec5m3z3m4xpu8q7uz6gv2d8zgv35h42ly6cme6hugq3jetkqxumsnwhqcfrjpgpfkq522yu0ew8rfvn353p46jtk4wd2fwq9fckn0e759j05zq0hpcjglac2n6j9pzxzsgdwgkc9gyhgt63ac2gtfwgp9k2ejn",
+     "invoiceStatus": "Cancelled",
+     "windowSeconds": 120,
+     "deadlineAt": 1797561317080,
+     "heldAt": 1797561197080,
+     "attestations": [],
+     "commitment": null,
+     "ciphertext": null,
+     "docTypes": [],
+     "sealedAt": null,
+     "settledAt": null,
+     "cancelledAt": 1797561197099,
+     "cancelReason": "buyer_cancelled",
+     "releaseKey": null,
+     "keyReleasedAt": null,
+     "revealedPreimage": null,
+     "invoiceFinalStatus": "Cancelled",
+     "paymentFinalChecked": false,
+     "payment": {
+      "demoWallet": true,
+      "paymentHash": "0x6fb2c54435d1c79e75a91c013cb54b646194caff93ee7da4e38fb86e772be1f5",
+      "status": "Created",
+      "startedAt": "2026-12-18T02:33:16.828Z",
+      "label": "testnet demo wallet (operator-funded node)"
+     },
+     "errors": [],
+     "requiredAttestation": "inspection_pass",
+     "canReveal": false,
+     "canReleaseKey": false,
+     "keyClaimEligibleAt": null,
+     "remainingMs": null,
+     "withinDeadline": false
+    },
+    {
+     "key": "balance",
+     "index": 1,
+     "label": "Balance \u2014 shipping documents & cargo gate",
+     "description": "70% balance. Released when the forwarder signs the house B/L + telex release attestation and the supplier seals the shipping pack. The cargo gate clears only on the settlement receipt.",
+     "usd": 3000,
+     "fibt": 3,
+     "status": "cancelled",
+     "paymentHash": "0x67e6b67bc8f78bae01b0db2a22a9271f41bbdc81c96f1a6e89463c10ae2d5f2d",
+     "invoiceAddress": "fibt3000000001p7y80zr6unjgfw0pnm6vkxnpmglpmwk35jqqk0q7kn20djs9j9af8xpj3f6hhf44y9v9n8x4w6cunuk3kn7v08kkfu3q87eqtpzd3gvgpwudm9mdy4qrg73tprdfnjl09vhy5nrnwuluz8sl2p622t4xxnnyeyp68h05pypvfeqmlffwjg07ppudw3f94tvvpw5nta98m2g62fl7txww3r3lg505qdxccxr54za8a6g5nexs925xd3pk8xdf08h3egkcr4v79dfqsdcm6zzqdnc706k67prd5eq526mlaj60pqgu2k4fywgmqsc9du82lt37le40gv4vesndwpzhtgux4s0y0c04q54sjl0lxtpv33h9gxxz65lzn34lkvefykyuxr0utff52rzsxksfsh9e5cvn42wsq87jjfx",
+     "invoiceStatus": "Cancelled",
+     "windowSeconds": 120,
+     "deadlineAt": null,
+     "heldAt": null,
+     "attestations": [],
+     "commitment": null,
+     "ciphertext": null,
+     "docTypes": [],
+     "sealedAt": null,
+     "settledAt": null,
+     "cancelledAt": 1797561197102,
+     "cancelReason": "buyer_cancelled",
+     "releaseKey": null,
+     "keyReleasedAt": null,
+     "revealedPreimage": null,
+     "invoiceFinalStatus": "Cancelled",
+     "paymentFinalChecked": false,
+     "payment": {
+      "demoWallet": false,
+      "paymentHash": null,
+      "status": null
+     },
+     "errors": [],
+     "requiredAttestation": "bl_telex",
+     "canReveal": false,
+     "canReleaseKey": false,
+     "keyClaimEligibleAt": null,
+     "remainingMs": null,
+     "withinDeadline": false
+    }
+   ],
+   "releasePolicy": "30% on signed inspection PASS \u00b7 70% on attested house B/L + telex release \u00b7 cargo gate tied to Fiber settlement receipt \u00b7 missed deadline cancels the hold and pays the supplier bond",
+   "keyReleaseGraceSeconds": 60,
+   "phase": "cancelled",
+   "outcome": "cancelled",
+   "failReason": null,
+   "failedAt": null,
+   "createdAt": 1797561196805,
+   "evidence": {
+    "rpc": [
+     {
+      "at": "2026-12-18T02:33:16.805Z",
+      "node": "gateway",
+      "milestone": null,
+      "method": "order_created",
+      "params": {
+       "orderId": "ord_6b1413bad2a5",
+       "poNumber": "PO-2026-INV",
+       "supplierId": "shenzhen",
+       "usdTotal": 5000,
+       "totalFibt": 5,
+       "depositPct": 30,
+       "bondUnits": 1,
+       "inspectionWindowSeconds": 120,
+       "shippingWindowSeconds": 120
+      },
+      "result": {
+       "phase": "draft"
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:16.812Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "new_invoice(hold)",
+      "params": {
+       "amount": "0xbebc200",
+       "currency": "Fibt",
+       "description": "Vouch Trade \u00b7 PO PO-2026-INV \u00b7 deposit \u00b7 ord_6b1413bad2a5",
+       "expiry": "0x127500",
+       "payment_hash": "0x6fb2c54435d1c79e75a91c013cb54b646194caff93ee7da4e38fb86e772be1f5",
+       "hash_algorithm": "sha256"
+      },
+      "result": {
+       "payment_hash": "0x6fb2c54435d1c79e75a91c013cb54b646194caff93ee7da4e38fb86e772be1f5",
+       "invoice_address_prefix": "fibt2000000001p7y80zr6unjgfw0pnm6vkx\u2026",
+       "attrs": [
+        {
+         "description": "Vouch Trade \u00b7 PO PO-2026-INV \u00b7 deposit \u00b7 ord_6b1413bad2a5"
+        },
+        {
+         "expiry_time": "0x127500"
+        },
+        {
+         "final_htlc_minimum_expiry_delta": "0x927c00"
+        },
+        {
+         "hash_algorithm": "sha256"
+        },
+        {
+         "payee_public_key": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53"
+        }
+       ]
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:16.814Z",
+      "node": "payee",
+      "milestone": "balance",
+      "method": "new_invoice(hold)",
+      "params": {
+       "amount": "0x11e1a300",
+       "currency": "Fibt",
+       "description": "Vouch Trade \u00b7 PO PO-2026-INV \u00b7 balance \u00b7 ord_6b1413bad2a5",
+       "expiry": "0x127500",
+       "payment_hash": "0x67e6b67bc8f78bae01b0db2a22a9271f41bbdc81c96f1a6e89463c10ae2d5f2d",
+       "hash_algorithm": "sha256"
+      },
+      "result": {
+       "payment_hash": "0x67e6b67bc8f78bae01b0db2a22a9271f41bbdc81c96f1a6e89463c10ae2d5f2d",
+       "invoice_address_prefix": "fibt3000000001p7y80zr6unjgfw0pnm6vkx\u2026",
+       "attrs": [
+        {
+         "description": "Vouch Trade \u00b7 PO PO-2026-INV \u00b7 balance \u00b7 ord_6b1413bad2a5"
+        },
+        {
+         "expiry_time": "0x127500"
+        },
+        {
+         "final_htlc_minimum_expiry_delta": "0x927c00"
+        },
+        {
+         "hash_algorithm": "sha256"
+        },
+        {
+         "payee_public_key": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53"
+        }
+       ]
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:16.828Z",
+      "node": "payer",
+      "milestone": "deposit",
+      "method": "send_payment(invoice)",
+      "params": {
+       "invoice_prefix": "fibt2000000001p7y80zr6unjgfw0pnm6vkx\u2026"
+      },
+      "result": {
+       "payment_hash": "0x6fb2c54435d1c79e75a91c013cb54b646194caff93ee7da4e38fb86e772be1f5",
+       "status": "Created"
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:17.080Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "get_invoice(polled)",
+      "params": {
+       "payment_hash": "0x6fb2c54435d1c79e75a91c013cb54b646194caff93ee7da4e38fb86e772be1f5"
+      },
+      "result": {
+       "status": "Received"
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:17.099Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "cancel_invoice(buyer)",
+      "params": {
+       "payment_hash": "0x6fb2c54435d1c79e75a91c013cb54b646194caff93ee7da4e38fb86e772be1f5"
+      },
+      "result": {
+       "ok": true,
+       "status": "Cancelled"
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:17.102Z",
+      "node": "payee",
+      "milestone": "balance",
+      "method": "cancel_invoice(buyer)",
+      "params": {
+       "payment_hash": "0x67e6b67bc8f78bae01b0db2a22a9271f41bbdc81c96f1a6e89463c10ae2d5f2d"
+      },
+      "result": {
+       "ok": true,
+       "status": "Cancelled"
+      }
+     }
+    ],
+    "balances": [
+     {
+      "label": "order created (draft)",
+      "milestone": null,
+      "at": "2026-12-18T02:33:16.807Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 19850000000,
+       "remote_balance": 20150000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 20150000000,
+       "remote_balance": 19850000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      }
+     },
+     {
+      "label": "order accepted \u2014 hold invoices Open",
+      "milestone": null,
+      "at": "2026-12-18T02:33:16.816Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 19850000000,
+       "remote_balance": 20150000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 20150000000,
+       "remote_balance": 19850000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      }
+     },
+     {
+      "label": "held (Received \u2014 funds encumbered in TLC)",
+      "milestone": "deposit",
+      "at": "2026-12-18T02:33:17.083Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 19850000000,
+       "remote_balance": 20150000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 200000000,
+       "pending_tlcs": 1
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 20150000000,
+       "remote_balance": 19850000000,
+       "offered_tlc_balance": 200000000,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      }
+     },
+     {
+      "label": "order cancelled by importer",
+      "milestone": null,
+      "at": "2026-12-18T02:33:17.104Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 19850000000,
+       "remote_balance": 20150000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 200000000,
+       "pending_tlcs": 1
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 20150000000,
+       "remote_balance": 19850000000,
+       "offered_tlc_balance": 200000000,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      }
+     }
+    ]
+   },
+   "errors": [],
+   "notional": {
+    "usdPerFibt": 1000,
+    "currency": "Fibt"
+   },
+   "links": {
+    "importer": "#/order/ord_6b1413bad2a5",
+    "supplierDesk": "#/order/ord_6b1413bad2a5/supplier",
+    "inspectorDesk": "#/order/ord_6b1413bad2a5/inspector",
+    "forwarderDesk": "#/order/ord_6b1413bad2a5/forwarder",
+    "proof": "#/proof"
+   },
+   "computed": {
+    "canAccept": false,
+    "canPayDeposit": false,
+    "canPayBalance": false,
+    "canCancel": false,
+    "bondSlashed": false
+   }
+  },
+  {
+   "id": "ord_2a5a7b1507e2",
+   "seq": 4,
+   "agent": {
+    "handle": "dune",
+    "name": "Layla Haddad",
+    "company": "Dune Sourcing DMCC",
+    "city": "Dubai, UAE",
+    "kyb": "KYB verified (demo)",
+    "feeSharePct": 35,
+    "initials": "LH",
+    "color": "#1f5b4f",
+    "createdAt": "2026-12-18T02:32:26.423Z"
+   },
+   "title": "Key withheld demo",
+   "poNumber": "PO-2026-CLAIM",
+   "incoterm": "FOB",
+   "goods": "Key withheld claim path test",
+   "importer": {
+    "name": "Claim Demo Importer",
+    "company": "Apex Imports LLC",
+    "city": "Dubai, UAE",
+    "initials": "CD",
+    "kyb": "KYB verified (demo)"
+   },
+   "supplier": {
+    "id": "shenzhen",
+    "name": "Shenzhen Lumen Electronics Co.",
+    "city": "Shenzhen, China",
+    "specialties": "Consumer electronics, chargers, accessories",
+    "kyb": "KYB verified (demo)",
+    "initials": "SL",
+    "color": "#7a3b1d",
+    "createdAt": "2026-12-18T02:32:26.423Z",
+    "stats": {
+     "orders": 6,
+     "completed": 2,
+     "failed": 2,
+     "slashed": 3,
+     "sealedTotal": 5,
+     "sealedOnTime": 5
+    },
+    "nodePubkey": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53"
+   },
+   "usdTotal": 5000,
+   "totalFibt": 5,
+   "depositPct": 30,
+   "notionalUsdPerFibt": 1000,
+   "bond": {
+    "units": 1,
+    "status": "slashed",
+    "slashes": [
+     {
+      "reason": "key_withheld",
+      "milestoneKey": "deposit",
+      "amountUnits": 1,
+      "paymentHash": "0xfbe465f115bb3f2815f286579182cb8c27e926a9b8604124f0a69222f0179666",
+      "status": "Success",
+      "feeShannons": 0,
+      "fromPubkey": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53",
+      "toPubkey": "0371a8e875ccb1e37fe3f0d038e4bb2480aa199ad5ba03246fca4a0181b9634392",
+      "at": "2026-12-18T02:33:16.794Z",
+      "node": "payee (supplier node keysend)"
+     }
+    ],
+    "attempts": 1
+   },
+   "cargoGate": {
+    "status": "locked",
+    "authorizedAt": null,
+    "releasedAt": null,
+    "releasedBy": null,
+    "receipt": null
+   },
+   "milestones": [
+    {
+     "key": "deposit",
+     "index": 0,
+     "label": "Deposit \u2014 inspected production",
+     "description": "30% deposit. Released when an inspector signs PASS and the supplier seals the production document pack (inspection certificate, commercial invoice, packing list).",
+     "usd": 2000,
+     "fibt": 2,
+     "status": "settled",
+     "paymentHash": "0xc71df85f69815b0218f10a3c9897ea28142b9ad75df674b2fc847d6ac3b08076",
+     "invoiceAddress": "fibt2000000001p7vx0xr27n2gfw0pmm6vhzahahxx9gkvsjtnzv94rusnj0y927sts7k46q62n636g0ryrz6jj6wnumj3g4q5v0axhulvqykw7c4f6xyclz44cfl7rp262hd44wlwmpt7mh588en3e566hlfcfz7qakxs2w40t8qczypcvjw7tdcnk5yug9dh5h8rvzme7t3ls82tyg0m3q9ykw722qmq77x0xsd97e3v3kpthzjgs87k692xggdc4p9w4h6s0wtfzfge484vkwm6pqwayf0ylz66j2ze0anejvhqhj26tw4jt55502q4qdtxcrllg7hqalh85ysf3nq3cx9m3la0vs6nlrqlvf2rf6lc0dlz7c7cj6ug3ewkp23e952jt3wlwsp0djw3qzy5r92aq6z5700m2symqqwe89neffgqr2relm",
+     "invoiceStatus": "Paid",
+     "windowSeconds": 120,
+     "deadlineAt": 1797561310913,
+     "heldAt": 1797561190913,
+     "attestations": [
+      {
+       "id": "att_aa8b0188",
+       "type": "inspection_pass",
+       "role": "inspector",
+       "signerName": "Claim Demo Inspector",
+       "verdict": "PASS",
+       "data": {
+        "checklist": {
+         "Quantity matches PO": true
+        },
+        "notes": "ok"
+       },
+       "dataHash": "0x96e619680e68189e73719e4a810219f71f123962964b0d10d1bbc7c480358c87",
+       "payload": "vouch-trade:attestation:v1|ord_2a5a7b1507e2|deposit|inspection_pass|PASS|0x96e619680e68189e73719e4a810219f71f123962964b0d10d1bbc7c480358c87|2026-12-18T02:33:10.924Z",
+       "signature": "VdwoqHhbUqVTWXRgYaIG6KRLNgUbo9VolyiUEajHy7oSmYcZ31I48XpUQSICRYEuAwcViQMsyWvqiquGIlUtWQ==",
+       "publicKeySpkiB64": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEi/0pM1uW3XwsuMq8LVXn/GBXDtssGfQvH0n2M8tJD7xmtvZ571lPwtyVI3AKf2w2IhgNE8CYlv2R7pct//vWtw==",
+       "alg": "ECDSA-P256-SHA256",
+       "at": "2026-12-18T02:33:10.924Z",
+       "orderId": "ord_2a5a7b1507e2",
+       "msKey": "deposit"
+      }
+     ],
+     "commitment": {
+      "alg": "ECDSA-P256-SHA256",
+      "payload": "vouch-trade:seal-commitment:v1|ord_2a5a7b1507e2|deposit|0x0b7b37108b45566fa7a18fcc4bcc62b985f456a20add1a4bfad78025bc8d68f2|0xd6c4d2981c056bb84b27510d650b623e80e4cbafce469ce404374e6f0fb6b546|0x8786d55fb1f5931f3e3567620ecc505bc19c0faa5bd596c362cff33aa5395c7c|0x29acb8f6c4f8214213e418aa89c700af30f5e0aff1f12d0cfbd0c572acfee741|2026-12-18T02:33:10.929Z",
+      "signature": "f4N/f8zJTE5NZDUt6yLzpvEpYsoJASOauCr2J1/aXJQv7eTf7L/LZlO2hqRn7ts1rFLbzKNAQuZ2FKD2Kx+Hvg==",
+      "publicKeySpkiB64": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEi/0pM1uW3XwsuMq8LVXn/GBXDtssGfQvH0n2M8tJD7xmtvZ571lPwtyVI3AKf2w2IhgNE8CYlv2R7pct//vWtw==",
+      "ciphertextHash": "0x0b7b37108b45566fa7a18fcc4bcc62b985f456a20add1a4bfad78025bc8d68f2",
+      "hK": "0xd6c4d2981c056bb84b27510d650b623e80e4cbafce469ce404374e6f0fb6b546",
+      "attestationsDigest": "0x8786d55fb1f5931f3e3567620ecc505bc19c0faa5bd596c362cff33aa5395c7c",
+      "docsDigest": "0x29acb8f6c4f8214213e418aa89c700af30f5e0aff1f12d0cfbd0c572acfee741",
+      "docTypes": [
+       "Packing list"
+      ],
+      "committedAt": "2026-12-18T02:33:10.929Z"
+     },
+     "ciphertext": {
+      "ciphertextB64": "ArPhgCHqNfqx0UluRaJ9Zfy41O2A2rTGFkG31YCg2J606n0uF3d94X7dc4KwGcXJNS49xf+UdFL8P/N6dM8ffnzaF07sTRZKPGXqUDXBRq1A7lBc84KylRJO7fqTJYkxorTgZg50Eq6LGgRQiC9Vnn2Q3XEmmbGxbcZug1W+wS/fmEYA9N9LG7dQ+5I=",
+      "ivB64": "uJ6VejSr9byO1JDT",
+      "bytes": 140
+     },
+     "docTypes": [
+      "Packing list"
+     ],
+     "sealedAt": 1797561190930,
+     "settledAt": 1797561190937,
+     "cancelledAt": null,
+     "cancelReason": null,
+     "releaseKey": null,
+     "keyReleasedAt": null,
+     "revealedPreimage": "0x74105c1d28c74157af40ba4da5a2a1ed06ea32a91147077eff053ef8ae02af71",
+     "invoiceFinalStatus": "Paid",
+     "paymentFinalChecked": true,
+     "payment": {
+      "demoWallet": true,
+      "paymentHash": "0xc71df85f69815b0218f10a3c9897ea28142b9ad75df674b2fc847d6ac3b08076",
+      "status": "Success",
+      "startedAt": "2026-12-18T02:33:10.658Z",
+      "label": "testnet demo wallet (operator-funded node)",
+      "preimage": "0x74105c1d28c74157af40ba4da5a2a1ed06ea32a91147077eff053ef8ae02af71",
+      "feeShannons": 0
+     },
+     "errors": [],
+     "requiredAttestation": "inspection_pass",
+     "canReveal": false,
+     "canReleaseKey": true,
+     "keyClaimEligibleAt": 1797561195937,
+     "remainingMs": null,
+     "withinDeadline": false
+    },
+    {
+     "key": "balance",
+     "index": 1,
+     "label": "Balance \u2014 shipping documents & cargo gate",
+     "description": "70% balance. Released when the forwarder signs the house B/L + telex release attestation and the supplier seals the shipping pack. The cargo gate clears only on the settlement receipt.",
+     "usd": 3000,
+     "fibt": 3,
+     "status": "awaiting_payment",
+     "paymentHash": "0xf6962ff393c5ef5897123c2b1d4d59f2039e9f70b36cbb4d01b004eb2f8f5e88",
+     "invoiceAddress": "fibt3000000001p7vx0xr27n2gfw0pmm6vhr9k34hyln7vsjtnrvxq5z5xlugukw0792h5m6agwasugc9rre5u6lycerrkcy4xmz2r6f9tghrw2sx8ps7kpf8qnh3xj88exfm38pfjn4ftz6gtqg76mrljcgj2v5v7wcan0tqs7muu3r9ycgydm58wnutu8qx3qulrezd907q07pm3k239xkh0tnp4hh08qddtngxtrs7fr7ksar84d8xau7rhltsvmlelqu2qlv5nmglv0adsjtxry7u3u26d49awlhl8rm24snsj6fg5l3vlynd7jlj60rwwu5c5rqpvvtv0wee7l8h6pzdx8lmwm7806ay0vpyadnf3fvkrqufyeak0c56wmkf6dn2hdltcrs6xpgdukm8j7h8t6f79jfpdmjehc6ruv62rsq2t5vs5",
+     "invoiceStatus": "Open",
+     "windowSeconds": 120,
+     "deadlineAt": null,
+     "heldAt": null,
+     "attestations": [],
+     "commitment": null,
+     "ciphertext": null,
+     "docTypes": [],
+     "sealedAt": null,
+     "settledAt": null,
+     "cancelledAt": null,
+     "cancelReason": null,
+     "releaseKey": null,
+     "keyReleasedAt": null,
+     "revealedPreimage": null,
+     "invoiceFinalStatus": null,
+     "paymentFinalChecked": false,
+     "payment": {
+      "demoWallet": false,
+      "paymentHash": null,
+      "status": null
+     },
+     "errors": [],
+     "requiredAttestation": "bl_telex",
+     "canReveal": false,
+     "canReleaseKey": false,
+     "keyClaimEligibleAt": null,
+     "remainingMs": null,
+     "withinDeadline": false
+    }
+   ],
+   "releasePolicy": "30% on signed inspection PASS \u00b7 70% on attested house B/L + telex release \u00b7 cargo gate tied to Fiber settlement receipt \u00b7 missed deadline cancels the hold and pays the supplier bond",
+   "keyReleaseGraceSeconds": 5,
+   "phase": "awaiting_balance",
+   "outcome": null,
+   "failReason": null,
+   "failedAt": null,
+   "createdAt": 1797561190632,
+   "evidence": {
+    "rpc": [
+     {
+      "at": "2026-12-18T02:33:10.632Z",
+      "node": "gateway",
+      "milestone": null,
+      "method": "order_created",
+      "params": {
+       "orderId": "ord_2a5a7b1507e2",
+       "poNumber": "PO-2026-CLAIM",
+       "supplierId": "shenzhen",
+       "usdTotal": 5000,
+       "totalFibt": 5,
+       "depositPct": 30,
+       "bondUnits": 1,
+       "inspectionWindowSeconds": 120,
+       "shippingWindowSeconds": 120
+      },
+      "result": {
+       "phase": "draft"
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:10.639Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "new_invoice(hold)",
+      "params": {
+       "amount": "0xbebc200",
+       "currency": "Fibt",
+       "description": "Vouch Trade \u00b7 PO PO-2026-CLAIM \u00b7 deposit \u00b7 ord_2a5a7b1507e2",
+       "expiry": "0x127500",
+       "payment_hash": "0xc71df85f69815b0218f10a3c9897ea28142b9ad75df674b2fc847d6ac3b08076",
+       "hash_algorithm": "sha256"
+      },
+      "result": {
+       "payment_hash": "0xc71df85f69815b0218f10a3c9897ea28142b9ad75df674b2fc847d6ac3b08076",
+       "invoice_address_prefix": "fibt2000000001p7vx0xr27n2gfw0pmm6vhz\u2026",
+       "attrs": [
+        {
+         "description": "Vouch Trade \u00b7 PO PO-2026-CLAIM \u00b7 deposit \u00b7 ord_2a5a7b1507e2"
+        },
+        {
+         "expiry_time": "0x127500"
+        },
+        {
+         "final_htlc_minimum_expiry_delta": "0x927c00"
+        },
+        {
+         "hash_algorithm": "sha256"
+        },
+        {
+         "payee_public_key": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53"
+        }
+       ]
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:10.641Z",
+      "node": "payee",
+      "milestone": "balance",
+      "method": "new_invoice(hold)",
+      "params": {
+       "amount": "0x11e1a300",
+       "currency": "Fibt",
+       "description": "Vouch Trade \u00b7 PO PO-2026-CLAIM \u00b7 balance \u00b7 ord_2a5a7b1507e2",
+       "expiry": "0x127500",
+       "payment_hash": "0xf6962ff393c5ef5897123c2b1d4d59f2039e9f70b36cbb4d01b004eb2f8f5e88",
+       "hash_algorithm": "sha256"
+      },
+      "result": {
+       "payment_hash": "0xf6962ff393c5ef5897123c2b1d4d59f2039e9f70b36cbb4d01b004eb2f8f5e88",
+       "invoice_address_prefix": "fibt3000000001p7vx0xr27n2gfw0pmm6vhr\u2026",
+       "attrs": [
+        {
+         "description": "Vouch Trade \u00b7 PO PO-2026-CLAIM \u00b7 balance \u00b7 ord_2a5a7b1507e2"
+        },
+        {
+         "expiry_time": "0x127500"
+        },
+        {
+         "final_htlc_minimum_expiry_delta": "0x927c00"
+        },
+        {
+         "hash_algorithm": "sha256"
+        },
+        {
+         "payee_public_key": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53"
+        }
+       ]
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:10.658Z",
+      "node": "payer",
+      "milestone": "deposit",
+      "method": "send_payment(invoice)",
+      "params": {
+       "invoice_prefix": "fibt2000000001p7vx0xr27n2gfw0pmm6vhz\u2026"
+      },
+      "result": {
+       "payment_hash": "0xc71df85f69815b0218f10a3c9897ea28142b9ad75df674b2fc847d6ac3b08076",
+       "status": "Created"
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:10.913Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "get_invoice(polled)",
+      "params": {
+       "payment_hash": "0xc71df85f69815b0218f10a3c9897ea28142b9ad75df674b2fc847d6ac3b08076"
+      },
+      "result": {
+       "status": "Received"
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:10.924Z",
+      "node": "gateway",
+      "milestone": "deposit",
+      "method": "sign_attestation(inspection_pass)",
+      "params": {
+       "orderId": "ord_2a5a7b1507e2",
+       "msKey": "deposit",
+       "type": "inspection_pass",
+       "verdict": "PASS",
+       "dataHash": "0x96e619680e68189e73719e4a810219f71f123962964b0d10d1bbc7c480358c87",
+       "signerName": "Claim Demo Inspector"
+      },
+      "result": {
+       "attestationId": "att_aa8b0188",
+       "signature_prefix": "VdwoqHhbUqVTWXRgYaIG6KRL\u2026"
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:10.930Z",
+      "node": "gateway",
+      "milestone": "deposit",
+      "method": "seal_commitment(deposit)",
+      "params": {
+       "orderId": "ord_2a5a7b1507e2",
+       "msKey": "deposit",
+       "ciphertextHash": "0x0b7b37108b45566fa7a18fcc4bcc62b985f456a20add1a4bfad78025bc8d68f2",
+       "hK": "0xd6c4d2981c056bb84b27510d650b623e80e4cbafce469ce404374e6f0fb6b546",
+       "attestationsDigest": "0x8786d55fb1f5931f3e3567620ecc505bc19c0faa5bd596c362cff33aa5395c7c",
+       "docsDigest": "0x29acb8f6c4f8214213e418aa89c700af30f5e0aff1f12d0cfbd0c572acfee741",
+       "docTypes": [
+        "Packing list"
+       ],
+       "committedAt": "2026-12-18T02:33:10.929Z"
+      },
+      "result": {
+       "signature_prefix": "f4N/f8zJTE5NZDUt6yLzpvEp\u2026",
+       "alg": "ECDSA-P256-SHA256"
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:10.933Z",
+      "node": "gateway",
+      "milestone": "deposit",
+      "method": "verify_secret",
+      "params": {
+       "computed": "0xf6962ff393c5ef5897123c2b1d4d59f2039e9f70b36cbb4d01b004eb2f8f5e88",
+       "expected": "0xc71df85f69815b0218f10a3c9897ea28142b9ad75df674b2fc847d6ac3b08076"
+      },
+      "result": {
+       "ok": false,
+       "error": "hash_mismatch"
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:10.937Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "settle_invoice",
+      "params": {
+       "payment_hash": "0xc71df85f69815b0218f10a3c9897ea28142b9ad75df674b2fc847d6ac3b08076",
+       "payment_preimage": "0x74105c1d28c74157af40ba4da5a2a1ed06ea32a91147077eff053ef8ae02af71"
+      },
+      "result": {
+       "ok": true,
+       "result": {}
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:11.191Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "get_invoice(settled)",
+      "params": {
+       "payment_hash": "0xc71df85f69815b0218f10a3c9897ea28142b9ad75df674b2fc847d6ac3b08076"
+      },
+      "result": {
+       "status": "Paid"
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:11.191Z",
+      "node": "payer",
+      "milestone": "deposit",
+      "method": "get_payment(settled)",
+      "params": {
+       "payment_hash": "0xc71df85f69815b0218f10a3c9897ea28142b9ad75df674b2fc847d6ac3b08076"
+      },
+      "result": {
+       "status": "Success",
+       "preimage": "0x74105c1d28c74157af40ba4da5a2a1ed06ea32a91147077eff053ef8ae02af71"
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:16.539Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "send_payment(keysend bond)",
+      "params": {
+       "target_pubkey": "0371a8e875ccb1e37fe3f0d038e4bb2480aa199ad5ba03246fca4a0181b9634392",
+       "amount": "0x5f5e100",
+       "keysend": true,
+       "reason": "key_withheld"
+      },
+      "result": {
+       "payment_hash": "0xfbe465f115bb3f2815f286579182cb8c27e926a9b8604124f0a69222f0179666",
+       "status": "Created"
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:16.794Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "get_payment(bond)",
+      "params": {
+       "payment_hash": "0xfbe465f115bb3f2815f286579182cb8c27e926a9b8604124f0a69222f0179666"
+      },
+      "result": {
+       "status": "Success",
+       "fee": "0x0",
+       "failed_error": null
+      }
+     }
+    ],
+    "balances": [
+     {
+      "label": "order created (draft)",
+      "milestone": null,
+      "at": "2026-12-18T02:33:10.634Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 19750000000,
+       "remote_balance": 20250000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 20250000000,
+       "remote_balance": 19750000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      }
+     },
+     {
+      "label": "order accepted \u2014 hold invoices Open",
+      "milestone": null,
+      "at": "2026-12-18T02:33:10.644Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 19750000000,
+       "remote_balance": 20250000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 20250000000,
+       "remote_balance": 19750000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      }
+     },
+     {
+      "label": "held (Received \u2014 funds encumbered in TLC)",
+      "milestone": "deposit",
+      "at": "2026-12-18T02:33:10.915Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 19750000000,
+       "remote_balance": 20250000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 200000000,
+       "pending_tlcs": 1
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 20250000000,
+       "remote_balance": 19750000000,
+       "offered_tlc_balance": 200000000,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      }
+     },
+     {
+      "label": "settled (Paid \u2014 deposit released)",
+      "milestone": "deposit",
+      "at": "2026-12-18T02:33:11.194Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 19950000000,
+       "remote_balance": 20050000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 20050000000,
+       "remote_balance": 19950000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      }
+     },
+     {
+      "label": "bond slashed (key_withheld)",
+      "milestone": "deposit",
+      "at": "2026-12-18T02:33:16.797Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 19850000000,
+       "remote_balance": 20150000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 20150000000,
+       "remote_balance": 19850000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      }
+     }
+    ]
+   },
+   "errors": [],
+   "notional": {
+    "usdPerFibt": 1000,
+    "currency": "Fibt"
+   },
+   "links": {
+    "importer": "#/order/ord_2a5a7b1507e2",
+    "supplierDesk": "#/order/ord_2a5a7b1507e2/supplier",
+    "inspectorDesk": "#/order/ord_2a5a7b1507e2/inspector",
+    "forwarderDesk": "#/order/ord_2a5a7b1507e2/forwarder",
+    "proof": "#/proof"
+   },
+   "computed": {
+    "canAccept": false,
+    "canPayDeposit": false,
+    "canPayBalance": true,
+    "canCancel": false,
+    "bondSlashed": true
+   }
+  },
+  {
+   "id": "ord_9a70f0bd18f9",
+   "seq": 3,
+   "agent": {
+    "handle": "dune",
+    "name": "Layla Haddad",
+    "company": "Dune Sourcing DMCC",
+    "city": "Dubai, UAE",
+    "kyb": "KYB verified (demo)",
+    "feeSharePct": 35,
+    "initials": "LH",
+    "color": "#1f5b4f",
+    "createdAt": "2026-12-18T02:32:26.423Z"
+   },
+   "title": "Inspection fail demo",
+   "poNumber": "PO-2026-FAIL",
+   "incoterm": "FOB",
+   "goods": "Cotton shirting rolls \u2014 inspection fail demo",
+   "importer": {
+    "name": "Fail Demo Importer",
+    "company": "Harbor Textiles LLC",
+    "city": "Dubai, UAE",
+    "initials": "FD",
+    "kyb": "KYB verified (demo)"
+   },
+   "supplier": {
+    "id": "surat",
+    "name": "Surat Weave Exports",
+    "city": "Surat, India",
+    "specialties": "Textiles, apparel, home fabrics",
+    "kyb": "KYB verified (demo)",
+    "initials": "SW",
+    "color": "#394f8a",
+    "createdAt": "2026-12-18T02:32:26.423Z",
+    "stats": {
+     "orders": 1,
+     "completed": 0,
+     "failed": 1,
+     "slashed": 1,
+     "sealedTotal": 0,
+     "sealedOnTime": 0
+    },
+    "nodePubkey": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53"
+   },
+   "usdTotal": 5000,
+   "totalFibt": 5,
+   "depositPct": 30,
+   "notionalUsdPerFibt": 1000,
+   "bond": {
+    "units": 1,
+    "status": "slashed",
+    "slashes": [
+     {
+      "reason": "inspection_failed",
+      "milestoneKey": "deposit",
+      "amountUnits": 1,
+      "paymentHash": "0x146cd357e349b1c0151c94de14534abe2ef0608c970b5454737e31223dc62227",
+      "status": "Success",
+      "feeShannons": 0,
+      "fromPubkey": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53",
+      "toPubkey": "0371a8e875ccb1e37fe3f0d038e4bb2480aa199ad5ba03246fca4a0181b9634392",
+      "at": "2026-12-18T02:33:10.622Z",
+      "node": "payee (supplier node keysend)"
+     }
+    ],
+    "attempts": 1
+   },
+   "cargoGate": {
+    "status": "locked",
+    "authorizedAt": null,
+    "releasedAt": null,
+    "releasedBy": null,
+    "receipt": null
+   },
+   "milestones": [
+    {
+     "key": "deposit",
+     "index": 0,
+     "label": "Deposit \u2014 inspected production",
+     "description": "30% deposit. Released when an inspector signs PASS and the supplier seals the production document pack (inspection certificate, commercial invoice, packing list).",
+     "usd": 2000,
+     "fibt": 2,
+     "status": "cancelled",
+     "paymentHash": "0x0d1c916993479c1d6732a01defccf727713afe2de15fb741cd91b7f9801c959e",
+     "invoiceAddress": "fibt2000000001p7gxlyrjanwgfw0pmm6vkmk7wwwyvygxsv3dw0yg4pp6w4qwmgq9x7avlfcs8j007y764tackxyeufwla3r7vhafmn2u5277f4kpqtt6s4w4na3lzgzvdqy7cmjau2jnkmpux43matx083aa7497pehakj7vmtwc9f4wdkqrfv9x4tp6rgtc75jt88lquk4nhm4m8h9p8y2lugnjsdfssgwtc3c36hc5xrmafscyyxk2e6faxd0fpf9hm0r84x3ykys2q4rzn857larej2c0ggphe0gsqlstmx367p96cr62am3xa5nymjd6gesfqhjvccplhued488emxw9yzujrj87dca0g4s8wcr0vhsh0ydjk86myes2njyynyzx6fwrtp7tc38rr6fvdky62s7jgc2y8n3uuuahss6gpr7cx3r",
+     "invoiceStatus": "Cancelled",
+     "windowSeconds": 120,
+     "deadlineAt": 1797561310083,
+     "heldAt": 1797561190083,
+     "attestations": [
+      {
+       "id": "att_88c7b106",
+       "type": "inspection_fail",
+       "role": "inspector",
+       "signerName": "Fail Demo Inspector",
+       "verdict": "FAIL",
+       "data": {
+        "checklist": {
+         "Quality and specs match approved sample": false
+        },
+        "notes": "Fabric weight below spec"
+       },
+       "dataHash": "0xbb26e32e8905b1a488239d3cc886d8d8b45d05fda09962a01238571c13bef552",
+       "payload": "vouch-trade:attestation:v1|ord_9a70f0bd18f9|deposit|inspection_fail|FAIL|0xbb26e32e8905b1a488239d3cc886d8d8b45d05fda09962a01238571c13bef552|2026-12-18T02:33:10.096Z",
+       "signature": "A9biUjrL0p+kMI8/Jv/k2Zq+W/A9ZxfMLYSZe+IoKaDN9TttAXXFhe0gXd4IeTsXRRGqNolIkCpdcbInhS2K1Q==",
+       "publicKeySpkiB64": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEi/0pM1uW3XwsuMq8LVXn/GBXDtssGfQvH0n2M8tJD7xmtvZ571lPwtyVI3AKf2w2IhgNE8CYlv2R7pct//vWtw==",
+       "alg": "ECDSA-P256-SHA256",
+       "at": "2026-12-18T02:33:10.096Z",
+       "orderId": "ord_9a70f0bd18f9",
+       "msKey": "deposit"
+      }
+     ],
+     "commitment": null,
+     "ciphertext": null,
+     "docTypes": [],
+     "sealedAt": null,
+     "settledAt": null,
+     "cancelledAt": 1797561190100,
+     "cancelReason": "inspection_failed",
+     "releaseKey": null,
+     "keyReleasedAt": null,
+     "revealedPreimage": null,
+     "invoiceFinalStatus": "Cancelled",
+     "paymentFinalChecked": false,
+     "payment": {
+      "demoWallet": true,
+      "paymentHash": "0x0d1c916993479c1d6732a01defccf727713afe2de15fb741cd91b7f9801c959e",
+      "status": "Failed",
+      "startedAt": "2026-12-18T02:33:09.830Z",
+      "label": "testnet demo wallet (operator-funded node)",
+      "failedError": "InvoiceCancelled"
+     },
+     "errors": [],
+     "requiredAttestation": "inspection_pass",
+     "canReveal": false,
+     "canReleaseKey": false,
+     "keyClaimEligibleAt": null,
+     "remainingMs": null,
+     "withinDeadline": false
+    },
+    {
+     "key": "balance",
+     "index": 1,
+     "label": "Balance \u2014 shipping documents & cargo gate",
+     "description": "70% balance. Released when the forwarder signs the house B/L + telex release attestation and the supplier seals the shipping pack. The cargo gate clears only on the settlement receipt.",
+     "usd": 3000,
+     "fibt": 3,
+     "status": "cancelled",
+     "paymentHash": "0x3c1e80ff66849cdb923282f50fbfdc4dff53aa4953160b3c6bd7f82b06d1a4e9",
+     "invoiceAddress": "fibt3000000001p7gxlyrjanwgfw0pmm6vkm7azvlrx004sjtnzvq5zzn95r9ssn67dku50rtn2gpevdjnq65vat34d9dst84dneuvapvh3da7uj9fujd7p7uhgrqk2qtk3u9ghzmp93a3p75srqma3smk2g7wwj8anpf3gxlgygfh9g6t7wv9ph99x5ly0z32czhl4av70jzd9m3pzxcz2pvswpykmsu7j35y98lzp9sw689nstzzq8ss649864jj4flf23av6jlxnqae9fmt85tw265mpv68d92ukxvy6tjan03j7gh3k3erpkcp0yh8ckytj8esqeqd35wts6dep3tag7qx3ehkaz0p9rnkw6zlaxtlannz5f2f3n53jf05nm6x2vqjutlps6pvw8eejhkk2c07evhrhp5ewqv3w0xqs0egqap9s4z",
+     "invoiceStatus": "Cancelled",
+     "windowSeconds": 120,
+     "deadlineAt": null,
+     "heldAt": null,
+     "attestations": [],
+     "commitment": null,
+     "ciphertext": null,
+     "docTypes": [],
+     "sealedAt": null,
+     "settledAt": null,
+     "cancelledAt": 1797561190358,
+     "cancelReason": "deposit_milestone_cancelled",
+     "releaseKey": null,
+     "keyReleasedAt": null,
+     "revealedPreimage": null,
+     "invoiceFinalStatus": "Cancelled",
+     "paymentFinalChecked": false,
+     "payment": {
+      "demoWallet": false,
+      "paymentHash": null,
+      "status": null
+     },
+     "errors": [],
+     "requiredAttestation": "bl_telex",
+     "canReveal": false,
+     "canReleaseKey": false,
+     "keyClaimEligibleAt": null,
+     "remainingMs": null,
+     "withinDeadline": false
+    }
+   ],
+   "releasePolicy": "30% on signed inspection PASS \u00b7 70% on attested house B/L + telex release \u00b7 cargo gate tied to Fiber settlement receipt \u00b7 missed deadline cancels the hold and pays the supplier bond",
+   "keyReleaseGraceSeconds": 60,
+   "phase": "failed",
+   "outcome": "failed",
+   "failReason": "inspection_failed",
+   "failedAt": 1797561190358,
+   "createdAt": 1797561189803,
+   "evidence": {
+    "rpc": [
+     {
+      "at": "2026-12-18T02:33:09.803Z",
+      "node": "gateway",
+      "milestone": null,
+      "method": "order_created",
+      "params": {
+       "orderId": "ord_9a70f0bd18f9",
+       "poNumber": "PO-2026-FAIL",
+       "supplierId": "surat",
+       "usdTotal": 5000,
+       "totalFibt": 5,
+       "depositPct": 30,
+       "bondUnits": 1,
+       "inspectionWindowSeconds": 120,
+       "shippingWindowSeconds": 120
+      },
+      "result": {
+       "phase": "draft"
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:09.813Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "new_invoice(hold)",
+      "params": {
+       "amount": "0xbebc200",
+       "currency": "Fibt",
+       "description": "Vouch Trade \u00b7 PO PO-2026-FAIL \u00b7 deposit \u00b7 ord_9a70f0bd18f9",
+       "expiry": "0x127500",
+       "payment_hash": "0x0d1c916993479c1d6732a01defccf727713afe2de15fb741cd91b7f9801c959e",
+       "hash_algorithm": "sha256"
+      },
+      "result": {
+       "payment_hash": "0x0d1c916993479c1d6732a01defccf727713afe2de15fb741cd91b7f9801c959e",
+       "invoice_address_prefix": "fibt2000000001p7gxlyrjanwgfw0pmm6vkm\u2026",
+       "attrs": [
+        {
+         "description": "Vouch Trade \u00b7 PO PO-2026-FAIL \u00b7 deposit \u00b7 ord_9a70f0bd18f9"
+        },
+        {
+         "expiry_time": "0x127500"
+        },
+        {
+         "final_htlc_minimum_expiry_delta": "0x927c00"
+        },
+        {
+         "hash_algorithm": "sha256"
+        },
+        {
+         "payee_public_key": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53"
+        }
+       ]
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:09.815Z",
+      "node": "payee",
+      "milestone": "balance",
+      "method": "new_invoice(hold)",
+      "params": {
+       "amount": "0x11e1a300",
+       "currency": "Fibt",
+       "description": "Vouch Trade \u00b7 PO PO-2026-FAIL \u00b7 balance \u00b7 ord_9a70f0bd18f9",
+       "expiry": "0x127500",
+       "payment_hash": "0x3c1e80ff66849cdb923282f50fbfdc4dff53aa4953160b3c6bd7f82b06d1a4e9",
+       "hash_algorithm": "sha256"
+      },
+      "result": {
+       "payment_hash": "0x3c1e80ff66849cdb923282f50fbfdc4dff53aa4953160b3c6bd7f82b06d1a4e9",
+       "invoice_address_prefix": "fibt3000000001p7gxlyrjanwgfw0pmm6vkm\u2026",
+       "attrs": [
+        {
+         "description": "Vouch Trade \u00b7 PO PO-2026-FAIL \u00b7 balance \u00b7 ord_9a70f0bd18f9"
+        },
+        {
+         "expiry_time": "0x127500"
+        },
+        {
+         "final_htlc_minimum_expiry_delta": "0x927c00"
+        },
+        {
+         "hash_algorithm": "sha256"
+        },
+        {
+         "payee_public_key": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53"
+        }
+       ]
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:09.830Z",
+      "node": "payer",
+      "milestone": "deposit",
+      "method": "send_payment(invoice)",
+      "params": {
+       "invoice_prefix": "fibt2000000001p7gxlyrjanwgfw0pmm6vkm\u2026"
+      },
+      "result": {
+       "payment_hash": "0x0d1c916993479c1d6732a01defccf727713afe2de15fb741cd91b7f9801c959e",
+       "status": "Created"
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:10.083Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "get_invoice(polled)",
+      "params": {
+       "payment_hash": "0x0d1c916993479c1d6732a01defccf727713afe2de15fb741cd91b7f9801c959e"
+      },
+      "result": {
+       "status": "Received"
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:10.096Z",
+      "node": "gateway",
+      "milestone": "deposit",
+      "method": "sign_attestation(inspection_fail)",
+      "params": {
+       "orderId": "ord_9a70f0bd18f9",
+       "msKey": "deposit",
+       "type": "inspection_fail",
+       "verdict": "FAIL",
+       "dataHash": "0xbb26e32e8905b1a488239d3cc886d8d8b45d05fda09962a01238571c13bef552",
+       "signerName": "Fail Demo Inspector"
+      },
+      "result": {
+       "attestationId": "att_88c7b106",
+       "signature_prefix": "A9biUjrL0p+kMI8/Jv/k2Zq+\u2026"
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:10.099Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "cancel_invoice",
+      "params": {
+       "payment_hash": "0x0d1c916993479c1d6732a01defccf727713afe2de15fb741cd91b7f9801c959e",
+       "reason": "inspection_failed"
+      },
+      "result": {
+       "ok": true,
+       "result": {
+        "invoice_address": "fibt2000000001p7gxlyrjanwgfw0pmm6vkmk7wwwyvygxsv3dw0yg4pp6w4qwmgq9x7avlfcs8j007y764tackxyeufwla3r7vhafmn2u5277f4kpqtt6s4w4na3lzgzvdqy7cmjau2jnkmpux43matx083aa7497pehakj7vmtwc9f4wdkqrfv9x4tp6rgtc75jt88lquk4nhm4m8h9p8y2lugnjsdfssgwtc3c36hc5xrmafscyyxk2e6faxd0fpf9hm0r84x3ykys2q4rzn857larej2c0ggphe0gsqlstmx367p96cr62am3xa5nymjd6gesfqhjvccplhued488emxw9yzujrj87dca0g4s8wcr0vhsh0ydjk86myes2njyynyzx6fwrtp7tc38rr6fvdky62s7jgc2y8n3uuuahss6gpr7cx3r",
+        "invoice": {
+         "currency": "Fibt",
+         "amount": "0xbebc200",
+         "signature": "17120c1818011f171c190d150707191b060e0504021c120312071e0d181d0f081510070e18030f0c1710170f040d1216071a1b0419100a13120404130402061a090e030b011e0b18110703031a090c0d16041a0a101e1208180a040713111c1c1c1d1710101a0801",
+         "data": {
+          "timestamp": "0x1a286ff05b4",
+          "payment_hash": "0x0d1c916993479c1d6732a01defccf727713afe2de15fb741cd91b7f9801c959e",
+          "attrs": [
+           {
+            "description": "Vouch Trade \u00b7 PO PO-2026-FAIL \u00b7 deposit \u00b7 ord_9a70f0bd18f9"
+           },
+           {
+            "expiry_time": "0x127500"
+           },
+           {
+            "final_htlc_minimum_expiry_delta": "0x927c00"
+           },
+           {
+            "hash_algorithm": "sha256"
+           },
+           {
+            "payee_public_key": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53"
+           }
+          ]
+         }
+        },
+        "status": "Cancelled"
+       }
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:10.100Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "get_invoice(after cancel)",
+      "params": {
+       "payment_hash": "0x0d1c916993479c1d6732a01defccf727713afe2de15fb741cd91b7f9801c959e"
+      },
+      "result": {
+       "status": "Cancelled"
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:10.353Z",
+      "node": "payer",
+      "milestone": "deposit",
+      "method": "get_payment(after cancel)",
+      "params": {
+       "payment_hash": "0x0d1c916993479c1d6732a01defccf727713afe2de15fb741cd91b7f9801c959e"
+      },
+      "result": {
+       "status": "Failed",
+       "failed_error": "InvoiceCancelled"
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:10.358Z",
+      "node": "payee",
+      "milestone": "balance",
+      "method": "cancel_invoice(balance cleanup)",
+      "params": {
+       "payment_hash": "0x3c1e80ff66849cdb923282f50fbfdc4dff53aa4953160b3c6bd7f82b06d1a4e9"
+      },
+      "result": {
+       "status": "Cancelled"
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:10.367Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "send_payment(keysend bond)",
+      "params": {
+       "target_pubkey": "0371a8e875ccb1e37fe3f0d038e4bb2480aa199ad5ba03246fca4a0181b9634392",
+       "amount": "0x5f5e100",
+       "keysend": true,
+       "reason": "inspection_failed"
+      },
+      "result": {
+       "payment_hash": "0x146cd357e349b1c0151c94de14534abe2ef0608c970b5454737e31223dc62227",
+       "status": "Created"
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:10.621Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "get_payment(bond)",
+      "params": {
+       "payment_hash": "0x146cd357e349b1c0151c94de14534abe2ef0608c970b5454737e31223dc62227"
+      },
+      "result": {
+       "status": "Success",
+       "fee": "0x0",
+       "failed_error": null
+      }
+     }
+    ],
+    "balances": [
+     {
+      "label": "order created (draft)",
+      "milestone": null,
+      "at": "2026-12-18T02:33:09.806Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 19850000000,
+       "remote_balance": 20150000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 20150000000,
+       "remote_balance": 19850000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      }
+     },
+     {
+      "label": "order accepted \u2014 hold invoices Open",
+      "milestone": null,
+      "at": "2026-12-18T02:33:09.817Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 19850000000,
+       "remote_balance": 20150000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 20150000000,
+       "remote_balance": 19850000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      }
+     },
+     {
+      "label": "held (Received \u2014 funds encumbered in TLC)",
+      "milestone": "deposit",
+      "at": "2026-12-18T02:33:10.086Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 19850000000,
+       "remote_balance": 20150000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 200000000,
+       "pending_tlcs": 1
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 20150000000,
+       "remote_balance": 19850000000,
+       "offered_tlc_balance": 200000000,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      }
+     },
+     {
+      "label": "cancelled by expiry (inspection_failed)",
+      "milestone": "deposit",
+      "at": "2026-12-18T02:33:10.355Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 19850000000,
+       "remote_balance": 20150000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 20150000000,
+       "remote_balance": 19850000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      }
+     },
+     {
+      "label": "bond slashed (inspection_failed)",
+      "milestone": "deposit",
+      "at": "2026-12-18T02:33:10.624Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 19750000000,
+       "remote_balance": 20250000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 20250000000,
+       "remote_balance": 19750000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      }
+     }
+    ]
+   },
+   "errors": [],
+   "notional": {
+    "usdPerFibt": 1000,
+    "currency": "Fibt"
+   },
+   "links": {
+    "importer": "#/order/ord_9a70f0bd18f9",
+    "supplierDesk": "#/order/ord_9a70f0bd18f9/supplier",
+    "inspectorDesk": "#/order/ord_9a70f0bd18f9/inspector",
+    "forwarderDesk": "#/order/ord_9a70f0bd18f9/forwarder",
+    "proof": "#/proof"
+   },
+   "computed": {
+    "canAccept": false,
+    "canPayDeposit": false,
+    "canPayBalance": false,
+    "canCancel": false,
+    "bondSlashed": true
+   }
+  },
+  {
+   "id": "ord_9ec23bf26cee",
+   "seq": 2,
+   "agent": {
+    "handle": "dune",
+    "name": "Layla Haddad",
+    "company": "Dune Sourcing DMCC",
+    "city": "Dubai, UAE",
+    "kyb": "KYB verified (demo)",
+    "feeSharePct": 35,
+    "initials": "LH",
+    "color": "#1f5b4f",
+    "createdAt": "2026-12-18T02:32:26.423Z"
+   },
+   "title": "Ghost demo \u2014 missed inspection window",
+   "poNumber": "PO-2026-GHOST",
+   "incoterm": "FOB",
+   "goods": "1,000 \u00d7 USB-C cables, inspection ghost demo",
+   "importer": {
+    "name": "Ahmed Al-Mansoori",
+    "company": "Gulf Gadget Retail LLC",
+    "city": "Dubai, UAE",
+    "initials": "AA",
+    "kyb": "KYB verified (demo)"
+   },
+   "supplier": {
+    "id": "shenzhen",
+    "name": "Shenzhen Lumen Electronics Co.",
+    "city": "Shenzhen, China",
+    "specialties": "Consumer electronics, chargers, accessories",
+    "kyb": "KYB verified (demo)",
+    "initials": "SL",
+    "color": "#7a3b1d",
+    "createdAt": "2026-12-18T02:32:26.423Z",
+    "stats": {
+     "orders": 6,
+     "completed": 2,
+     "failed": 2,
+     "slashed": 3,
+     "sealedTotal": 5,
+     "sealedOnTime": 5
+    },
+    "nodePubkey": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53"
+   },
+   "usdTotal": 5000,
+   "totalFibt": 5,
+   "depositPct": 30,
+   "notionalUsdPerFibt": 1000,
+   "bond": {
+    "units": 1,
+    "status": "slashed",
+    "slashes": [
+     {
+      "reason": "ghost_deadline",
+      "milestoneKey": "deposit",
+      "amountUnits": 1,
+      "paymentHash": "0xe0ffa122025a4563c763d9b7da11e0d08bc8162b06674db312ec47e014d529a5",
+      "status": "Success",
+      "feeShannons": 0,
+      "fromPubkey": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53",
+      "toPubkey": "0371a8e875ccb1e37fe3f0d038e4bb2480aa199ad5ba03246fca4a0181b9634392",
+      "at": "2026-12-18T02:33:08.920Z",
+      "node": "payee (supplier node keysend)"
+     }
+    ],
+    "attempts": 1
+   },
+   "cargoGate": {
+    "status": "locked",
+    "authorizedAt": null,
+    "releasedAt": null,
+    "releasedBy": null,
+    "receipt": null
+   },
+   "milestones": [
+    {
+     "key": "deposit",
+     "index": 0,
+     "label": "Deposit \u2014 inspected production",
+     "description": "30% deposit. Released when an inspector signs PASS and the supplier seals the production document pack (inspection certificate, commercial invoice, packing list).",
+     "usd": 2000,
+     "fibt": 2,
+     "status": "cancelled",
+     "paymentHash": "0xc0556d036df9e0c48ffc661bc0f5eda3a690bac8487ac511277980f1981bb08c",
+     "invoiceAddress": "fibt2000000001p7vx0xr27n2gfw0pmm6vhrtjgs2k88004s8aw09n3xfqnp2u2wfkhtcvv8gjdr4n8eqks5nzfhv6fpy72dtxeh3c4s4238p4u20dq24aqj0dgwt4679nsr55j343yg3gtvjqzq43qsqx0qcxshesukqzn0j4ku0d6nvykr65kujuu2eecucys5wfyqvpcjadg70pym8kegq458wpyxqamgdxkxmyecjdeasd89nnfm8u3sgk5jrhpdyq0y5fjvqfta06lxfslp9gtqavkp4y38ep32rs4rns5ka7l3ffjpseus7yzxkces8qpptlugpcnuewma5emnxcegx24wum87dsxwskep9c0z2sszl56nelrm6czxqv3sv8q32eyplacem0x5mm4vg448v4g07npp4vf988xtz2dtpwsppmqer9",
+     "invoiceStatus": "Cancelled",
+     "windowSeconds": 30,
+     "deadlineAt": 1797561188042,
+     "heldAt": 1797561158042,
+     "attestations": [],
+     "commitment": null,
+     "ciphertext": null,
+     "docTypes": [],
+     "sealedAt": null,
+     "settledAt": null,
+     "cancelledAt": 1797561188396,
+     "cancelReason": "ghost_deadline",
+     "releaseKey": null,
+     "keyReleasedAt": null,
+     "revealedPreimage": null,
+     "invoiceFinalStatus": "Cancelled",
+     "paymentFinalChecked": false,
+     "payment": {
+      "demoWallet": true,
+      "paymentHash": "0xc0556d036df9e0c48ffc661bc0f5eda3a690bac8487ac511277980f1981bb08c",
+      "status": "Failed",
+      "startedAt": "2026-12-18T02:32:37.785Z",
+      "label": "testnet demo wallet (operator-funded node)",
+      "failedError": "InvoiceCancelled"
+     },
+     "errors": [],
+     "requiredAttestation": "inspection_pass",
+     "canReveal": false,
+     "canReleaseKey": false,
+     "keyClaimEligibleAt": null,
+     "remainingMs": null,
+     "withinDeadline": false
+    },
+    {
+     "key": "balance",
+     "index": 1,
+     "label": "Balance \u2014 shipping documents & cargo gate",
+     "description": "70% balance. Released when the forwarder signs the house B/L + telex release attestation and the supplier seals the shipping pack. The cargo gate clears only on the settlement receipt.",
+     "usd": 3000,
+     "fibt": 3,
+     "status": "cancelled",
+     "paymentHash": "0x4454aa2f7553556a170a6bcd2a27984f6b1e06ba8cdf2b074ee7f5c5a090742e",
+     "invoiceAddress": "fibt3000000001p7vx0xr27n2gfw0pmm6vhrektwn3f8rd2v60npft785vyjn7nw885783r5p987hd2zf2p79ukjnnv0uhkytr3vx6f5xpx9r9h7n8s3tfu66s8dx304xchn5rmpsy8j0ajkflhgz48ngz0t3yapvjcpx7gqltzp2hmtde4hmdf7eyg6wzmpdv3k5r8kc7chuhchgqqex5f5kxrpy3wvjza083tt7jjmf6wfrrgra3j84qxjxrzy9y4hl89z22e0ch9h0yd2hh6ud4u3waqz9ngw3tq62wltrja0ue9qtjz3eqk69mw5paadmf7yjjquknk0738fxrpacdhltx9mplwvz0e5lm9qddlv6y553csp4xcjw3z08svl2k9pnaut75wtrsjtzdgw7kw0jw3pqy7p997karwzkuhjjgpryaf0p",
+     "invoiceStatus": "Cancelled",
+     "windowSeconds": 60,
+     "deadlineAt": null,
+     "heldAt": null,
+     "attestations": [],
+     "commitment": null,
+     "ciphertext": null,
+     "docTypes": [],
+     "sealedAt": null,
+     "settledAt": null,
+     "cancelledAt": 1797561188658,
+     "cancelReason": "deposit_milestone_cancelled",
+     "releaseKey": null,
+     "keyReleasedAt": null,
+     "revealedPreimage": null,
+     "invoiceFinalStatus": "Cancelled",
+     "paymentFinalChecked": false,
+     "payment": {
+      "demoWallet": false,
+      "paymentHash": null,
+      "status": null
+     },
+     "errors": [],
+     "requiredAttestation": "bl_telex",
+     "canReveal": false,
+     "canReleaseKey": false,
+     "keyClaimEligibleAt": null,
+     "remainingMs": null,
+     "withinDeadline": false
+    }
+   ],
+   "releasePolicy": "30% on signed inspection PASS \u00b7 70% on attested house B/L + telex release \u00b7 cargo gate tied to Fiber settlement receipt \u00b7 missed deadline cancels the hold and pays the supplier bond",
+   "keyReleaseGraceSeconds": 60,
+   "phase": "failed",
+   "outcome": "failed",
+   "failReason": "ghost_deadline",
+   "failedAt": 1797561188658,
+   "createdAt": 1797561157551,
+   "evidence": {
+    "rpc": [
+     {
+      "at": "2026-12-18T02:32:37.551Z",
+      "node": "gateway",
+      "milestone": null,
+      "method": "order_created",
+      "params": {
+       "orderId": "ord_9ec23bf26cee",
+       "poNumber": "PO-2026-GHOST",
+       "supplierId": "shenzhen",
+       "usdTotal": 5000,
+       "totalFibt": 5,
+       "depositPct": 30,
+       "bondUnits": 1,
+       "inspectionWindowSeconds": 30,
+       "shippingWindowSeconds": 60
+      },
+      "result": {
+       "phase": "draft"
+      }
+     },
+     {
+      "at": "2026-12-18T02:32:37.619Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "new_invoice(hold)",
+      "params": {
+       "amount": "0xbebc200",
+       "currency": "Fibt",
+       "description": "Vouch Trade \u00b7 PO PO-2026-GHOST \u00b7 deposit \u00b7 ord_9ec23bf26cee",
+       "expiry": "0x127500",
+       "payment_hash": "0xc0556d036df9e0c48ffc661bc0f5eda3a690bac8487ac511277980f1981bb08c",
+       "hash_algorithm": "sha256"
+      },
+      "result": {
+       "payment_hash": "0xc0556d036df9e0c48ffc661bc0f5eda3a690bac8487ac511277980f1981bb08c",
+       "invoice_address_prefix": "fibt2000000001p7vx0xr27n2gfw0pmm6vhr\u2026",
+       "attrs": [
+        {
+         "description": "Vouch Trade \u00b7 PO PO-2026-GHOST \u00b7 deposit \u00b7 ord_9ec23bf26cee"
+        },
+        {
+         "expiry_time": "0x127500"
+        },
+        {
+         "final_htlc_minimum_expiry_delta": "0x927c00"
+        },
+        {
+         "hash_algorithm": "sha256"
+        },
+        {
+         "payee_public_key": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53"
+        }
+       ]
+      }
+     },
+     {
+      "at": "2026-12-18T02:32:37.622Z",
+      "node": "payee",
+      "milestone": "balance",
+      "method": "new_invoice(hold)",
+      "params": {
+       "amount": "0x11e1a300",
+       "currency": "Fibt",
+       "description": "Vouch Trade \u00b7 PO PO-2026-GHOST \u00b7 balance \u00b7 ord_9ec23bf26cee",
+       "expiry": "0x127500",
+       "payment_hash": "0x4454aa2f7553556a170a6bcd2a27984f6b1e06ba8cdf2b074ee7f5c5a090742e",
+       "hash_algorithm": "sha256"
+      },
+      "result": {
+       "payment_hash": "0x4454aa2f7553556a170a6bcd2a27984f6b1e06ba8cdf2b074ee7f5c5a090742e",
+       "invoice_address_prefix": "fibt3000000001p7vx0xr27n2gfw0pmm6vhr\u2026",
+       "attrs": [
+        {
+         "description": "Vouch Trade \u00b7 PO PO-2026-GHOST \u00b7 balance \u00b7 ord_9ec23bf26cee"
+        },
+        {
+         "expiry_time": "0x127500"
+        },
+        {
+         "final_htlc_minimum_expiry_delta": "0x927c00"
+        },
+        {
+         "hash_algorithm": "sha256"
+        },
+        {
+         "payee_public_key": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53"
+        }
+       ]
+      }
+     },
+     {
+      "at": "2026-12-18T02:32:37.785Z",
+      "node": "payer",
+      "milestone": "deposit",
+      "method": "send_payment(invoice)",
+      "params": {
+       "invoice_prefix": "fibt2000000001p7vx0xr27n2gfw0pmm6vhr\u2026"
+      },
+      "result": {
+       "payment_hash": "0xc0556d036df9e0c48ffc661bc0f5eda3a690bac8487ac511277980f1981bb08c",
+       "status": "Created"
+      }
+     },
+     {
+      "at": "2026-12-18T02:32:38.042Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "get_invoice(polled)",
+      "params": {
+       "payment_hash": "0xc0556d036df9e0c48ffc661bc0f5eda3a690bac8487ac511277980f1981bb08c"
+      },
+      "result": {
+       "status": "Received"
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:08.394Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "cancel_invoice",
+      "params": {
+       "payment_hash": "0xc0556d036df9e0c48ffc661bc0f5eda3a690bac8487ac511277980f1981bb08c",
+       "reason": "ghost_deadline"
+      },
+      "result": {
+       "ok": true,
+       "result": {
+        "invoice_address": "fibt2000000001p7vx0xr27n2gfw0pmm6vhrtjgs2k88004s8aw09n3xfqnp2u2wfkhtcvv8gjdr4n8eqks5nzfhv6fpy72dtxeh3c4s4238p4u20dq24aqj0dgwt4679nsr55j343yg3gtvjqzq43qsqx0qcxshesukqzn0j4ku0d6nvykr65kujuu2eecucys5wfyqvpcjadg70pym8kegq458wpyxqamgdxkxmyecjdeasd89nnfm8u3sgk5jrhpdyq0y5fjvqfta06lxfslp9gtqavkp4y38ep32rs4rns5ka7l3ffjpseus7yzxkces8qpptlugpcnuewma5emnxcegx24wum87dsxwskep9c0z2sszl56nelrm6czxqv3sv8q32eyplacem0x5mm4vg448v4g07npp4vf988xtz2dtpwsppmqer9",
+        "invoice": {
+         "currency": "Fibt",
+         "amount": "0xbebc200",
+         "signature": "0118131c190e1b1d14191b1306181908060a150e1c1b071e0d10060e1016190105180f020a1010021f141a13191f031b1a180206000c11100c0700110a1904011f1d18191b0f06141b1b150c081515070c15080f1e130101150c09050707060b020a0d0b010e1001",
+         "data": {
+          "timestamp": "0x1a286fe87f1",
+          "payment_hash": "0xc0556d036df9e0c48ffc661bc0f5eda3a690bac8487ac511277980f1981bb08c",
+          "attrs": [
+           {
+            "description": "Vouch Trade \u00b7 PO PO-2026-GHOST \u00b7 deposit \u00b7 ord_9ec23bf26cee"
+           },
+           {
+            "expiry_time": "0x127500"
+           },
+           {
+            "final_htlc_minimum_expiry_delta": "0x927c00"
+           },
+           {
+            "hash_algorithm": "sha256"
+           },
+           {
+            "payee_public_key": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53"
+           }
+          ]
+         }
+        },
+        "status": "Cancelled"
+       }
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:08.396Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "get_invoice(after cancel)",
+      "params": {
+       "payment_hash": "0xc0556d036df9e0c48ffc661bc0f5eda3a690bac8487ac511277980f1981bb08c"
+      },
+      "result": {
+       "status": "Cancelled"
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:08.652Z",
+      "node": "payer",
+      "milestone": "deposit",
+      "method": "get_payment(after cancel)",
+      "params": {
+       "payment_hash": "0xc0556d036df9e0c48ffc661bc0f5eda3a690bac8487ac511277980f1981bb08c"
+      },
+      "result": {
+       "status": "Failed",
+       "failed_error": "InvoiceCancelled"
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:08.658Z",
+      "node": "payee",
+      "milestone": "balance",
+      "method": "cancel_invoice(balance cleanup)",
+      "params": {
+       "payment_hash": "0x4454aa2f7553556a170a6bcd2a27984f6b1e06ba8cdf2b074ee7f5c5a090742e"
+      },
+      "result": {
+       "status": "Cancelled"
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:08.666Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "send_payment(keysend bond)",
+      "params": {
+       "target_pubkey": "0371a8e875ccb1e37fe3f0d038e4bb2480aa199ad5ba03246fca4a0181b9634392",
+       "amount": "0x5f5e100",
+       "keysend": true,
+       "reason": "ghost_deadline"
+      },
+      "result": {
+       "payment_hash": "0xe0ffa122025a4563c763d9b7da11e0d08bc8162b06674db312ec47e014d529a5",
+       "status": "Created"
+      }
+     },
+     {
+      "at": "2026-12-18T02:33:08.920Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "get_payment(bond)",
+      "params": {
+       "payment_hash": "0xe0ffa122025a4563c763d9b7da11e0d08bc8162b06674db312ec47e014d529a5"
+      },
+      "result": {
+       "status": "Success",
+       "fee": "0x0",
+       "failed_error": null
+      }
+     }
+    ],
+    "balances": [
+     {
+      "label": "order created (draft)",
+      "milestone": null,
+      "at": "2026-12-18T02:32:37.554Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 19950000000,
+       "remote_balance": 20050000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 20050000000,
+       "remote_balance": 19950000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      }
+     },
+     {
+      "label": "order accepted \u2014 hold invoices Open",
+      "milestone": null,
+      "at": "2026-12-18T02:32:37.625Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 19950000000,
+       "remote_balance": 20050000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 20050000000,
+       "remote_balance": 19950000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      }
+     },
+     {
+      "label": "held (Received \u2014 funds encumbered in TLC)",
+      "milestone": "deposit",
+      "at": "2026-12-18T02:32:38.045Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 19950000000,
+       "remote_balance": 20050000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 200000000,
+       "pending_tlcs": 1
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 20050000000,
+       "remote_balance": 19950000000,
+       "offered_tlc_balance": 200000000,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      }
+     },
+     {
+      "label": "cancelled by expiry (ghost_deadline)",
+      "milestone": "deposit",
+      "at": "2026-12-18T02:33:08.655Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 19950000000,
+       "remote_balance": 20050000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 20050000000,
+       "remote_balance": 19950000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      }
+     },
+     {
+      "label": "bond slashed (ghost_deadline)",
+      "milestone": "deposit",
+      "at": "2026-12-18T02:33:08.924Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 19850000000,
+       "remote_balance": 20150000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 20150000000,
+       "remote_balance": 19850000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      }
+     }
+    ]
+   },
+   "errors": [],
+   "notional": {
+    "usdPerFibt": 1000,
+    "currency": "Fibt"
+   },
+   "links": {
+    "importer": "#/order/ord_9ec23bf26cee",
+    "supplierDesk": "#/order/ord_9ec23bf26cee/supplier",
+    "inspectorDesk": "#/order/ord_9ec23bf26cee/inspector",
+    "forwarderDesk": "#/order/ord_9ec23bf26cee/forwarder",
+    "proof": "#/proof"
+   },
+   "computed": {
+    "canAccept": false,
+    "canPayDeposit": false,
+    "canPayBalance": false,
+    "canCancel": false,
+    "bondSlashed": true
+   }
+  },
+  {
+   "id": "ord_5639103fd8de",
+   "seq": 1,
+   "agent": {
+    "handle": "dune",
+    "name": "Layla Haddad",
+    "company": "Dune Sourcing DMCC",
+    "city": "Dubai, UAE",
+    "kyb": "KYB verified (demo)",
+    "feeSharePct": 35,
+    "initials": "LH",
+    "color": "#1f5b4f",
+    "createdAt": "2026-12-18T02:32:26.423Z"
+   },
+   "title": "2,000 USB-C GaN chargers \u2014 Q1 restock",
+   "poNumber": "PO-2026-001",
+   "incoterm": "FOB",
+   "goods": "2,000 \u00d7 65W GaN USB-C chargers, CE/FCC, retail packaging, per approved sample",
+   "importer": {
+    "name": "Ahmed Al-Mansoori",
+    "company": "Gulf Gadget Retail LLC",
+    "city": "Dubai, UAE",
+    "initials": "AA",
+    "kyb": "KYB verified (demo)"
+   },
+   "supplier": {
+    "id": "shenzhen",
+    "name": "Shenzhen Lumen Electronics Co.",
+    "city": "Shenzhen, China",
+    "specialties": "Consumer electronics, chargers, accessories",
+    "kyb": "KYB verified (demo)",
+    "initials": "SL",
+    "color": "#7a3b1d",
+    "createdAt": "2026-12-18T02:32:26.423Z",
+    "stats": {
+     "orders": 6,
+     "completed": 2,
+     "failed": 2,
+     "slashed": 3,
+     "sealedTotal": 5,
+     "sealedOnTime": 5
+    },
+    "nodePubkey": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53"
+   },
+   "usdTotal": 40000,
+   "totalFibt": 40,
+   "depositPct": 30,
+   "notionalUsdPerFibt": 1000,
+   "bond": {
+    "units": 4,
+    "status": "active",
+    "slashes": [],
+    "attempts": 0
+   },
+   "cargoGate": {
+    "status": "released",
+    "authorizedAt": 1797561155455,
+    "releasedAt": 1797561156443,
+    "releasedBy": "Omar Farouk \u00b7 Crescent Freight (demo)",
+    "receipt": {
+     "paymentHash": "0x2a964d65a38add58b8ad94bcd4a391cb6e303c435ba5e3ed96904552888de122",
+     "preimage": "0x44d45eda99e07f647eac30cf66ef37242b9c7f3b553243d32f1da11a40b4e007",
+     "invoiceStatus": "Paid",
+     "paymentStatus": "Success",
+     "settledAt": 1797561155197,
+     "verifiedAt": 1797561155455,
+     "settlementReceipt": "0x44d45eda99e0\u20261a40b4e007"
+    }
+   },
+   "milestones": [
+    {
+     "key": "deposit",
+     "index": 0,
+     "label": "Deposit \u2014 inspected production",
+     "description": "30% deposit. Released when an inspector signs PASS and the supplier seals the production document pack (inspection certificate, commercial invoice, packing list).",
+     "usd": 12000,
+     "fibt": 12,
+     "status": "settled",
+     "paymentHash": "0x9688a1df4930687759793a52349d8aa789c93b44493fee4bbea6f474a70c30d5",
+     "invoiceAddress": "fibt12000000001p7y80zr6unjgfw0pnm6vktlg7mg7vljy0flmsvpfekhc0lzsrceezcmd7x5p3lqq7snme5g0wcw7z5833hgk3c6js84hlq5ehts70hves23j3882jxke94x95crflxfxn8gh5xunhrfnh3jfxemhdqymfvdayhaa75wvd27w3r5h2ww77hvhm3tktkfa0fu0xm4mdmwwyqy3u96j6qa6gnemsrf92x6225a4hat045atzwnef40suczs6eajmneqa5nzlgvcv6e7h6lyurn3q9p7xe29glm9xps3awu754lptuulxl9dvw6nzsqcm4l05e6d7d8txqszr0k96wc8eskmwmz29mds8xqtwnrfaktmvcx9k9uv56qnuc6wnz0ekf4an4zxj7emuqaknw2ukahyr5n8e08lmgq386l87",
+     "invoiceStatus": "Paid",
+     "windowSeconds": 600,
+     "deadlineAt": 1797561751644,
+     "heldAt": 1797561151644,
+     "attestations": [
+      {
+       "id": "att_bbc491bd",
+       "type": "inspection_pass",
+       "role": "inspector",
+       "signerName": "Tariq Aziz \u00b7 Meridian Inspection (demo)",
+       "verdict": "PASS",
+       "data": {
+        "checklist": {
+         "Quantity matches PO": true,
+         "Quality and specs match approved sample": true,
+         "Packaging and labeling pass": true,
+         "Geotagged photos and measurements captured": true
+        },
+        "notes": "Visual and functional check on AQL 2.5 sample. All 125 sampled units passed; serial range verified against the packing list.",
+        "inspectedAt": "2026-12-18T02:32:32.610Z"
+       },
+       "dataHash": "0x43004cd378c257aca1e0c15bc75c3debcc4f432a88023055c6d3968d4c817a33",
+       "payload": "vouch-trade:attestation:v1|ord_5639103fd8de|deposit|inspection_pass|PASS|0x43004cd378c257aca1e0c15bc75c3debcc4f432a88023055c6d3968d4c817a33|2026-12-18T02:32:32.617Z",
+       "signature": "KlGah2jEr0bY2kEGcwPDRFpy+GQB5rX/JvroaMT8IUXhgiABszGxvU3iA06FVzhOHq1mb2qvRfpvFGc55Sx18A==",
+       "publicKeySpkiB64": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEi/0pM1uW3XwsuMq8LVXn/GBXDtssGfQvH0n2M8tJD7xmtvZ571lPwtyVI3AKf2w2IhgNE8CYlv2R7pct//vWtw==",
+       "alg": "ECDSA-P256-SHA256",
+       "at": "2026-12-18T02:32:32.617Z",
+       "orderId": "ord_5639103fd8de",
+       "msKey": "deposit"
+      }
+     ],
+     "commitment": {
+      "alg": "ECDSA-P256-SHA256",
+      "payload": "vouch-trade:seal-commitment:v1|ord_5639103fd8de|deposit|0x1266a337f4279cfa0f8236e56ffd7959bc67ddb17bf7f98e61f541b223cf7402|0xfbe67594278c0319bd637f002c6aa150a84897ed40952b7f22e400667aa0c905|0x1db692b21b7218ff3625beacb05bf62454c6c72a73087522ce6a8e23176caa87|0x363e3baf3db3cf411fed1b23036fdd5088a0fa6f3da53151ffcfa60db4ea47d8|2026-12-18T02:32:32.739Z",
+      "signature": "aMDIFeG1hBjcabaD2w6goA5tb7WspBBYC+yfurHeYiaHSO/wGL9at4qQwJg3gcGXIVyCYpA+vWnOXn44E2d/9w==",
+      "publicKeySpkiB64": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEi/0pM1uW3XwsuMq8LVXn/GBXDtssGfQvH0n2M8tJD7xmtvZ571lPwtyVI3AKf2w2IhgNE8CYlv2R7pct//vWtw==",
+      "ciphertextHash": "0x1266a337f4279cfa0f8236e56ffd7959bc67ddb17bf7f98e61f541b223cf7402",
+      "hK": "0xfbe67594278c0319bd637f002c6aa150a84897ed40952b7f22e400667aa0c905",
+      "attestationsDigest": "0x1db692b21b7218ff3625beacb05bf62454c6c72a73087522ce6a8e23176caa87",
+      "docsDigest": "0x363e3baf3db3cf411fed1b23036fdd5088a0fa6f3da53151ffcfa60db4ea47d8",
+      "docTypes": [
+       "Inspection certificate",
+       "Commercial invoice",
+       "Packing list"
+      ],
+      "committedAt": "2026-12-18T02:32:32.739Z"
+     },
+     "ciphertext": {
+      "ciphertextB64": "1IAJ5e4bxgXvj+j+uRh3ZUVNwSKOp6Uku8dL1TrX261MfRz4g5ALnDbWXi7DjhA1gV0B6hxFs56Fissiqts5jQ4uy2/0/MvkwYbvobZhIssD5EQvvlgOO1O89b9u6yy+6oaDt3ANwdRp/rG1kZwF7VAl4UaX+2OlaaxTFlZM2I3fRe/s/+NxuAUAodV6bg4rfWNVHt7w/OV+S7/scM/w2W9vbp8ot+2wSbR/+bIQzJWyBwEYJQlV7CxDcqlPkrSidzQCP1BMJw4E3TCS3Kkstbl8Yvd6n9M5SGB5/4XeYj/4dek9euQ8bva7rNw9hb27NwkVcC9RE2KFxzapM6V1l9sinO35+tAbMMtPA7eSvZ/HczeTC455Qv9jsDwqP+ITIz8tyl23xOYH3nVj0oS2CI6Srfcr8eg/qXRhV/F0KE9Eb0hAQs2TAawDQ8DUm/Mo/BjebMyQuBASNEknV61Vf6NO+BbzcCZwVu4K/wsL/We3xbLXc/ZBNj0Gs6IVH89C3J7C2nlyqTEcIY+QMN3UtyTbH7vcLskdn7XDlDSMRXV8MY5nmVBFbigafUY7joIcEUQHvPJAjrYLano9FIS60ReMTFXKDL5WNqOvyltinNBQbLbCS2dL8rF0+aALwm6qh2IlGRTGvkwDhS9oorD5no954cUjaxG7fbSLcJrHbt0xe4PYHiQ1oYeI68ISAtK5xIQ56qjlmoZ4Irgx6fx/kJtYPVS69GJ4Vk59MC+dHr/lGsc3Z7pdJUEfALVC18jz68g6KPXipyCb5q3/uPmjZR8qSS4gASIS1VWvIS9J+x2tlZMP/mm93Q+lBovGDF31/6h2pNWgPHFKbqonpPaKJ007UqBk/IioSfh4Tuk/+28k5zWrKBe2gIjVfDRAZP6/yASdTv9JNA42zv8a1d3Wt6aGavPDpsCiAtCDVQGKjbuVzjTuY4x47Jj/kMx0RYqkGUBjCfKMSuWD9E0zbabo8t1pwGFBMilJZCP5iR7/EWKOIsKdpddMGG3LD7K40fX1W7o+uaZ9vPYH48WFxGhx6MBwh3JixnyMBorZTbYN2TFXeTwGw001HWnLXlqXuoHtIEQ6GUCBY1nFrAiHb2UkSsAnHpMkZXnW9CNr/5HJHcL79ZlwkAESe0tlNdytxVa4pHEx8GWud+HNodY06etOC5oZSoK4NzBwMgCq9aJdimSx7hdRaJyxI/pzeB1jnB8Q6TA4y7W4kpcjUIknZ+WLCnpTHM6qNWK/BcLYHvsaTaLd4LyHJPkNdKXNQkq5y+z7IDpzOzM6kY1qqYxJpV9wvXoHVHtvEHUBBEpZEoLJ1JUYMT4dN7VZmak4HJW0SSHafZm+xJNLVEUdmXilzIpzHgQWQrfW/NQ0/WFAJlq2sMeWZK7l3YxtPoQXxmatQeE0OcQj1U1EvnMn1tIFavU5wA4v7JcDVqM5Uz6AhWhCeuvHUFD3Qpis33lZUmAO+nE68YjSkR9QO0gHK4zful04AgrJy9Bglc0yxGgNB0+ejGRWsc2M3mdOgSXdD+FaniUZCjyTyoJkx8qR6kc8vZE7CYiwDnlof0cSgZn37FthQ41hbDSLz9vnDL/yDWf3CXonNFRd5eg4DZYiTfBvOSFHHClbT6xKVuwCNJcnfgl6p5V1BhutFFIl105cXEcBkPjj9n3t1yxnM7fAUusPODpHT1plPC0yPP1hcmlMplezOfhS9hPLFexhSGu03SGlu+4vPYvuvkK6WMqhN3sUb5WJIUbOuc0f98ELbjBBY1o/FsosVqEhl6F7wRiCrASB/w5Iej9M/vST5Dwhd/UZnOIRCT9J5oK8IiWK/K5ntm8ZJBpGKxlZ6UxKcyuGR1x/ns3i3rIHrF8JaVgw4RBPUQFnJSi8ICqdfmKbJ/Rj8KmAAA+SE1pP7IeyXRHlgKBWifeqgaK4AFbs4snT9cbkU2Bz6T25J1cibPNROeT25WQFC+GpkqjM7ajrh9hvAOlA+4aYiddLjmkCCa7OuA0DJLXtZoNKAmMeykA+rLcx8nUumqc2YHGW55oFec4FnZR0YEv4ze8A/cGajlvU2gWHxXImvDT3D81K7KHSEYR7IxOd+P1CN6jwZH9N7o+BTroAewNF9Awoi4I5QMtdx7PUk9CW5LpMC5k1hI1Pm/Sw34XavZxXvKHYEvrufunbWKE4RaQd5N/EmJo273Eg/VOrbg++hTzaE2nUgujxFJb87vUI0mycUVu8JgYmvIduixW320GPfa4dqn6VQSZu5j1J3UVwW4N16pd3LeK2+aPGAnlZIIzrdlVkIKqlnPHBlnJ7sc6YtznCz5ScV9L4HMqzGvMXlW91FazcX+RFsbgtXPIK8uMoeZ2Mf3sukP3V8CEsagGavVLNEjlGit57rytM0HUVVuLyBwgRe3biPYh69n4Y1mzy+CAQ+fpo3ZGZU/jBH0BkwAKvXNW1Z6ww6OCMRVAdYqDOzBHBpmEQ4ObxOllsm7RU5sZBdkVl6gFBLP63w66CzelBia6mJxML1/nE8/S/1jC+xLLZzv8cV3QQa7saqhTXh3dj7ubQ48W6U+Iiwe3FG41NbTs2JSephEk+7XahFDra6L7MTzpu0D1pnKmh3EgCyW7VeSwLTbLDs6SgpjLI7z/ssR8hG6V6ToXKSg/FMX4XyrM3M1EdskoaRXRct5wAI0m3hXX6RsOpEZMcAQxFWALK0UHTVaq06LHL2TDHni5CrZXyH5u3j3goRzGD3yk9Xn0qKNT090iOtM1O7d5SC2zTh1K3Iso5kKFGmg6/mdCRddZzqWYtv3BFDgyVwftFvpoFN1DseTv6dtYDQ9dQ7HSYDtK7byobO+gPjAK10reze14NRLcgEtwECNixmAK7fAjVZDP5Oxo7P6PNReAGKhUB2w9zUKPr56faMvW1wtrUKzgw7TGZ/UEY0XJ09s9YKAr5xHY17l3A0EE0tK1COSuPAGB4DO5MbjLSg3KNOR/seMBXmIIV1yjPb3tO91T9O05u5tPv+cSrM9qVqEPU10PVcSeP0VgGjUITZipJAOTXVh1Fs+QIb2U8SV0gqvpltKH8CfDUYlLnP8vKURqtORbMuOAA8/TO8fFT0ZL5EAJcMtGlFx2E0pXSzzMW+XqAp6P9e94=",
+      "ivB64": "bm2UnYtW7GEWEY7l",
+      "bytes": 2342
+     },
+     "docTypes": [
+      "Inspection certificate",
+      "Commercial invoice",
+      "Packing list"
+     ],
+     "sealedAt": 1797561152740,
+     "settledAt": 1797561153465,
+     "cancelledAt": null,
+     "cancelReason": null,
+     "releaseKey": "0x1ee757d6e09abe940f49b38d95e3dbfb5edc3d1951088cd61703fb7fda65c13c",
+     "keyReleasedAt": 1797561153962,
+     "revealedPreimage": "0x720fd43aa5c48dd52c88641c59115f59c0ef8129eb64f14f86f509b42ac27cf1",
+     "invoiceFinalStatus": "Paid",
+     "paymentFinalChecked": true,
+     "payment": {
+      "demoWallet": true,
+      "paymentHash": "0x9688a1df4930687759793a52349d8aa789c93b44493fee4bbea6f474a70c30d5",
+      "status": "Success",
+      "startedAt": "2026-12-18T02:32:31.390Z",
+      "label": "testnet demo wallet (operator-funded node)",
+      "preimage": "0x720fd43aa5c48dd52c88641c59115f59c0ef8129eb64f14f86f509b42ac27cf1",
+      "feeShannons": 0
+     },
+     "errors": [],
+     "requiredAttestation": "inspection_pass",
+     "canReveal": false,
+     "canReleaseKey": false,
+     "keyClaimEligibleAt": null,
+     "remainingMs": null,
+     "withinDeadline": false
+    },
+    {
+     "key": "balance",
+     "index": 1,
+     "label": "Balance \u2014 shipping documents & cargo gate",
+     "description": "70% balance. Released when the forwarder signs the house B/L + telex release attestation and the supplier seals the shipping pack. The cargo gate clears only on the settlement receipt.",
+     "usd": 28000,
+     "fibt": 28,
+     "status": "settled",
+     "paymentHash": "0x2a964d65a38add58b8ad94bcd4a391cb6e303c435ba5e3ed96904552888de122",
+     "invoiceAddress": "fibt28000000001p7y80zr6unjgfw0pnm6vkvn9shntwmjy0flmsvq0hhajtznjjw92v05r4x58q73xl2dfx4hjwn5vng2h2afd2hlpdc9t98xm5cc3l5dedzquh83vs72dv70j2fdxxrycv2j5nag0u2a38v8pw236h0knqr5y4ltl4uw5e7lmu3zr7lt3jqmsrh7fhpzpzct4ex5v4mkq3zge5n6nzcgjgah9hre42y99s65fna92fmhgefqk2q4f6n69khlxqr3kh9dgfdl2wwamcrwl3q3gdm8rzr4vx733k7qgymyy0848lzplgawgx4w5xk4ntcw7ald3xs7hz58u5fzw2ysmw7az6v4n3y7phgnk0ue8was7safyer60c9th4q8sw3tvtghv6u22vy7kphy8rr0ach6af6xkcergptx4d35",
+     "invoiceStatus": "Received",
+     "windowSeconds": 900,
+     "deadlineAt": 1797562054607,
+     "heldAt": 1797561154607,
+     "attestations": [
+      {
+       "id": "att_c7609f62",
+       "type": "bl_telex",
+       "role": "forwarder",
+       "signerName": "Omar Farouk \u00b7 Crescent Freight (demo)",
+       "verdict": "SIGNED",
+       "data": {
+        "blNumber": "COSU6389471120",
+        "vessel": "MSC ARIES",
+        "voyage": "V.042E",
+        "portOfLoading": "Yantian, Shenzhen",
+        "portOfDischarge": "Jebel Ali, Dubai",
+        "containers": "1 \u00d7 40'HQ \u00b7 MSKU7741203",
+        "telexRelease": "Authorized on verified balance settlement receipt",
+        "attestedAt": "2026-12-18T02:32:35.007Z"
+       },
+       "dataHash": "0x2bb075baad61ecb43f5324c06eeb68aa7425ae43ca213ba62ec12110cb1c5d1d",
+       "payload": "vouch-trade:attestation:v1|ord_5639103fd8de|balance|bl_telex|SIGNED|0x2bb075baad61ecb43f5324c06eeb68aa7425ae43ca213ba62ec12110cb1c5d1d|2026-12-18T02:32:35.011Z",
+       "signature": "V1Jw7niSz/2eCtXIf3J35FhY8MK0nWxBxmcqA+ZubF8YVYsz0Rw5pQ887B/ajp2dHakPtDBREoBIe0F/aOmt+g==",
+       "publicKeySpkiB64": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEi/0pM1uW3XwsuMq8LVXn/GBXDtssGfQvH0n2M8tJD7xmtvZ571lPwtyVI3AKf2w2IhgNE8CYlv2R7pct//vWtw==",
+       "alg": "ECDSA-P256-SHA256",
+       "at": "2026-12-18T02:32:35.011Z",
+       "orderId": "ord_5639103fd8de",
+       "msKey": "balance"
+      }
+     ],
+     "commitment": {
+      "alg": "ECDSA-P256-SHA256",
+      "payload": "vouch-trade:seal-commitment:v1|ord_5639103fd8de|balance|0xe7fd62728db81131742aa521d56f5042aafe5fedd7f3acf5ca52cf17998e5aa8|0x1e7d0b542666f0fbb259e92ab163430a8342749f0d7f29b1856822caea54e311|0x16678ebe4fd9898613d5079cca061b04e7ffff39704c3b16adb6d6a1d0cd36e1|0x072998d0adfd0d11703930e90c9bbbd1e2e9a5f3da895e7137a56fa75ed3174c|2026-12-18T02:32:35.097Z",
+      "signature": "eyaQhSim9Y6kMewOlsf1jWTUiOVOxmwKgvRBCTC4pjeZZhAWeSvWN3mdwNr31/E/a8/vLJ3q+Lr41e4TZ1VbJQ==",
+      "publicKeySpkiB64": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEi/0pM1uW3XwsuMq8LVXn/GBXDtssGfQvH0n2M8tJD7xmtvZ571lPwtyVI3AKf2w2IhgNE8CYlv2R7pct//vWtw==",
+      "ciphertextHash": "0xe7fd62728db81131742aa521d56f5042aafe5fedd7f3acf5ca52cf17998e5aa8",
+      "hK": "0x1e7d0b542666f0fbb259e92ab163430a8342749f0d7f29b1856822caea54e311",
+      "attestationsDigest": "0x16678ebe4fd9898613d5079cca061b04e7ffff39704c3b16adb6d6a1d0cd36e1",
+      "docsDigest": "0x072998d0adfd0d11703930e90c9bbbd1e2e9a5f3da895e7137a56fa75ed3174c",
+      "docTypes": [
+       "House Bill of Lading",
+       "Telex release",
+       "Commercial invoice"
+      ],
+      "committedAt": "2026-12-18T02:32:35.097Z"
+     },
+     "ciphertext": {
+      "ciphertextB64": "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",
+      "ivB64": "n4rsv6qXHCM5yHEr",
+      "bytes": 2166
+     },
+     "docTypes": [
+      "House Bill of Lading",
+      "Telex release",
+      "Commercial invoice"
+     ],
+     "sealedAt": 1797561155098,
+     "settledAt": 1797561155197,
+     "cancelledAt": null,
+     "cancelReason": null,
+     "releaseKey": "0x292feed7cf7cfa019d5e1031f7fde331ea74548cba49f69e9e8d6dfe4a262cdd",
+     "keyReleasedAt": 1797561155859,
+     "revealedPreimage": "0x44d45eda99e07f647eac30cf66ef37242b9c7f3b553243d32f1da11a40b4e007",
+     "invoiceFinalStatus": "Paid",
+     "paymentFinalChecked": true,
+     "payment": {
+      "demoWallet": true,
+      "paymentHash": "0x2a964d65a38add58b8ad94bcd4a391cb6e303c435ba5e3ed96904552888de122",
+      "status": "Success",
+      "startedAt": "2026-12-18T02:32:34.354Z",
+      "label": "testnet demo wallet (operator-funded node)",
+      "preimage": "0x44d45eda99e07f647eac30cf66ef37242b9c7f3b553243d32f1da11a40b4e007",
+      "feeShannons": 0
+     },
+     "errors": [],
+     "requiredAttestation": "bl_telex",
+     "canReveal": false,
+     "canReleaseKey": false,
+     "keyClaimEligibleAt": null,
+     "remainingMs": null,
+     "withinDeadline": false
+    }
+   ],
+   "releasePolicy": "30% on signed inspection PASS \u00b7 70% on attested house B/L + telex release \u00b7 cargo gate tied to Fiber settlement receipt \u00b7 missed deadline cancels the hold and pays the supplier bond",
+   "keyReleaseGraceSeconds": 60,
+   "phase": "completed",
+   "outcome": null,
+   "failReason": null,
+   "failedAt": null,
+   "createdAt": 1797561150781,
+   "evidence": {
+    "rpc": [
+     {
+      "at": "2026-12-18T02:32:30.781Z",
+      "node": "gateway",
+      "milestone": null,
+      "method": "order_created",
+      "params": {
+       "orderId": "ord_5639103fd8de",
+       "poNumber": "PO-2026-001",
+       "supplierId": "shenzhen",
+       "usdTotal": 40000,
+       "totalFibt": 40,
+       "depositPct": 30,
+       "bondUnits": 4,
+       "inspectionWindowSeconds": 600,
+       "shippingWindowSeconds": 900
+      },
+      "result": {
+       "phase": "draft"
+      }
+     },
+     {
+      "at": "2026-12-18T02:32:31.289Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "new_invoice(hold)",
+      "params": {
+       "amount": "0x47868c00",
+       "currency": "Fibt",
+       "description": "Vouch Trade \u00b7 PO PO-2026-001 \u00b7 deposit \u00b7 ord_5639103fd8de",
+       "expiry": "0x127500",
+       "payment_hash": "0x9688a1df4930687759793a52349d8aa789c93b44493fee4bbea6f474a70c30d5",
+       "hash_algorithm": "sha256"
+      },
+      "result": {
+       "payment_hash": "0x9688a1df4930687759793a52349d8aa789c93b44493fee4bbea6f474a70c30d5",
+       "invoice_address_prefix": "fibt12000000001p7y80zr6unjgfw0pnm6vk\u2026",
+       "attrs": [
+        {
+         "description": "Vouch Trade \u00b7 PO PO-2026-001 \u00b7 deposit \u00b7 ord_5639103fd8de"
+        },
+        {
+         "expiry_time": "0x127500"
+        },
+        {
+         "final_htlc_minimum_expiry_delta": "0x927c00"
+        },
+        {
+         "hash_algorithm": "sha256"
+        },
+        {
+         "payee_public_key": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53"
+        }
+       ]
+      }
+     },
+     {
+      "at": "2026-12-18T02:32:31.295Z",
+      "node": "payee",
+      "milestone": "balance",
+      "method": "new_invoice(hold)",
+      "params": {
+       "amount": "0xa6e49c00",
+       "currency": "Fibt",
+       "description": "Vouch Trade \u00b7 PO PO-2026-001 \u00b7 balance \u00b7 ord_5639103fd8de",
+       "expiry": "0x127500",
+       "payment_hash": "0x2a964d65a38add58b8ad94bcd4a391cb6e303c435ba5e3ed96904552888de122",
+       "hash_algorithm": "sha256"
+      },
+      "result": {
+       "payment_hash": "0x2a964d65a38add58b8ad94bcd4a391cb6e303c435ba5e3ed96904552888de122",
+       "invoice_address_prefix": "fibt28000000001p7y80zr6unjgfw0pnm6vk\u2026",
+       "attrs": [
+        {
+         "description": "Vouch Trade \u00b7 PO PO-2026-001 \u00b7 balance \u00b7 ord_5639103fd8de"
+        },
+        {
+         "expiry_time": "0x127500"
+        },
+        {
+         "final_htlc_minimum_expiry_delta": "0x927c00"
+        },
+        {
+         "hash_algorithm": "sha256"
+        },
+        {
+         "payee_public_key": "03ffecf86b900d6e2f04a43321d3d993463e0c18bc8d7f5be6ade7d079a4a98d53"
+        }
+       ]
+      }
+     },
+     {
+      "at": "2026-12-18T02:32:31.390Z",
+      "node": "payer",
+      "milestone": "deposit",
+      "method": "send_payment(invoice)",
+      "params": {
+       "invoice_prefix": "fibt12000000001p7y80zr6unjgfw0pnm6vk\u2026"
+      },
+      "result": {
+       "payment_hash": "0x9688a1df4930687759793a52349d8aa789c93b44493fee4bbea6f474a70c30d5",
+       "status": "Created"
+      }
+     },
+     {
+      "at": "2026-12-18T02:32:31.469Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "get_invoice(Received)",
+      "params": {
+       "payment_hash": "0x9688a1df4930687759793a52349d8aa789c93b44493fee4bbea6f474a70c30d5"
+      },
+      "result": {
+       "status": "Received"
+      }
+     },
+     {
+      "at": "2026-12-18T02:32:31.644Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "get_invoice(polled)",
+      "params": {
+       "payment_hash": "0x9688a1df4930687759793a52349d8aa789c93b44493fee4bbea6f474a70c30d5"
+      },
+      "result": {
+       "status": "Received"
+      }
+     },
+     {
+      "at": "2026-12-18T02:32:32.618Z",
+      "node": "gateway",
+      "milestone": "deposit",
+      "method": "sign_attestation(inspection_pass)",
+      "params": {
+       "orderId": "ord_5639103fd8de",
+       "msKey": "deposit",
+       "type": "inspection_pass",
+       "verdict": "PASS",
+       "dataHash": "0x43004cd378c257aca1e0c15bc75c3debcc4f432a88023055c6d3968d4c817a33",
+       "signerName": "Tariq Aziz \u00b7 Meridian Inspection (demo)"
+      },
+      "result": {
+       "attestationId": "att_bbc491bd",
+       "signature_prefix": "KlGah2jEr0bY2kEGcwPDRFpy\u2026"
+      }
+     },
+     {
+      "at": "2026-12-18T02:32:32.740Z",
+      "node": "gateway",
+      "milestone": "deposit",
+      "method": "seal_commitment(deposit)",
+      "params": {
+       "orderId": "ord_5639103fd8de",
+       "msKey": "deposit",
+       "ciphertextHash": "0x1266a337f4279cfa0f8236e56ffd7959bc67ddb17bf7f98e61f541b223cf7402",
+       "hK": "0xfbe67594278c0319bd637f002c6aa150a84897ed40952b7f22e400667aa0c905",
+       "attestationsDigest": "0x1db692b21b7218ff3625beacb05bf62454c6c72a73087522ce6a8e23176caa87",
+       "docsDigest": "0x363e3baf3db3cf411fed1b23036fdd5088a0fa6f3da53151ffcfa60db4ea47d8",
+       "docTypes": [
+        "Inspection certificate",
+        "Commercial invoice",
+        "Packing list"
+       ],
+       "committedAt": "2026-12-18T02:32:32.739Z"
+      },
+      "result": {
+       "signature_prefix": "aMDIFeG1hBjcabaD2w6goA5t\u2026",
+       "alg": "ECDSA-P256-SHA256"
+      }
+     },
+     {
+      "at": "2026-12-18T02:32:33.465Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "settle_invoice",
+      "params": {
+       "payment_hash": "0x9688a1df4930687759793a52349d8aa789c93b44493fee4bbea6f474a70c30d5",
+       "payment_preimage": "0x720fd43aa5c48dd52c88641c59115f59c0ef8129eb64f14f86f509b42ac27cf1"
+      },
+      "result": {
+       "ok": true,
+       "result": {}
+      }
+     },
+     {
+      "at": "2026-12-18T02:32:33.476Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "get_invoice(settled)",
+      "params": {
+       "payment_hash": "0x9688a1df4930687759793a52349d8aa789c93b44493fee4bbea6f474a70c30d5"
+      },
+      "result": {
+       "status": "Received"
+      }
+     },
+     {
+      "at": "2026-12-18T02:32:33.476Z",
+      "node": "payer",
+      "milestone": "deposit",
+      "method": "get_payment(settled)",
+      "params": {
+       "payment_hash": "0x9688a1df4930687759793a52349d8aa789c93b44493fee4bbea6f474a70c30d5"
+      },
+      "result": {
+       "status": "Success",
+       "preimage": "0x720fd43aa5c48dd52c88641c59115f59c0ef8129eb64f14f86f509b42ac27cf1"
+      }
+     },
+     {
+      "at": "2026-12-18T02:32:33.724Z",
+      "node": "payee",
+      "milestone": "deposit",
+      "method": "get_invoice(settled)",
+      "params": {
+       "payment_hash": "0x9688a1df4930687759793a52349d8aa789c93b44493fee4bbea6f474a70c30d5"
+      },
+      "result": {
+       "status": "Paid"
+      }
+     },
+     {
+      "at": "2026-12-18T02:32:33.724Z",
+      "node": "payer",
+      "milestone": "deposit",
+      "method": "get_payment(settled)",
+      "params": {
+       "payment_hash": "0x9688a1df4930687759793a52349d8aa789c93b44493fee4bbea6f474a70c30d5"
+      },
+      "result": {
+       "status": "Success",
+       "preimage": "0x720fd43aa5c48dd52c88641c59115f59c0ef8129eb64f14f86f509b42ac27cf1"
+      }
+     },
+     {
+      "at": "2026-12-18T02:32:33.962Z",
+      "node": "gateway",
+      "milestone": "deposit",
+      "method": "release_key(deposit)",
+      "params": {
+       "orderId": "ord_5639103fd8de",
+       "msKey": "deposit",
+       "hK": "0xfbe67594278c0319bd637f002c6aa150a84897ed40952b7f22e400667aa0c905"
+      },
+      "result": {
+       "ok": true,
+       "releasedAt": "2026-12-18T02:32:33.962Z"
+      }
+     },
+     {
+      "at": "2026-12-18T02:32:34.354Z",
+      "node": "payer",
+      "milestone": "balance",
+      "method": "send_payment(invoice)",
+      "params": {
+       "invoice_prefix": "fibt28000000001p7y80zr6unjgfw0pnm6vk\u2026"
+      },
+      "result": {
+       "payment_hash": "0x2a964d65a38add58b8ad94bcd4a391cb6e303c435ba5e3ed96904552888de122",
+       "status": "Created"
+      }
+     },
+     {
+      "at": "2026-12-18T02:32:34.472Z",
+      "node": "payee",
+      "milestone": "balance",
+      "method": "get_invoice(Received)",
+      "params": {
+       "payment_hash": "0x2a964d65a38add58b8ad94bcd4a391cb6e303c435ba5e3ed96904552888de122"
+      },
+      "result": {
+       "status": "Received"
+      }
+     },
+     {
+      "at": "2026-12-18T02:32:34.607Z",
+      "node": "payee",
+      "milestone": "balance",
+      "method": "get_invoice(polled)",
+      "params": {
+       "payment_hash": "0x2a964d65a38add58b8ad94bcd4a391cb6e303c435ba5e3ed96904552888de122"
+      },
+      "result": {
+       "status": "Received"
+      }
+     },
+     {
+      "at": "2026-12-18T02:32:35.012Z",
+      "node": "gateway",
+      "milestone": "balance",
+      "method": "sign_attestation(bl_telex)",
+      "params": {
+       "orderId": "ord_5639103fd8de",
+       "msKey": "balance",
+       "type": "bl_telex",
+       "verdict": "SIGNED",
+       "dataHash": "0x2bb075baad61ecb43f5324c06eeb68aa7425ae43ca213ba62ec12110cb1c5d1d",
+       "signerName": "Omar Farouk \u00b7 Crescent Freight (demo)"
+      },
+      "result": {
+       "attestationId": "att_c7609f62",
+       "signature_prefix": "V1Jw7niSz/2eCtXIf3J35FhY\u2026"
+      }
+     },
+     {
+      "at": "2026-12-18T02:32:35.098Z",
+      "node": "gateway",
+      "milestone": "balance",
+      "method": "seal_commitment(balance)",
+      "params": {
+       "orderId": "ord_5639103fd8de",
+       "msKey": "balance",
+       "ciphertextHash": "0xe7fd62728db81131742aa521d56f5042aafe5fedd7f3acf5ca52cf17998e5aa8",
+       "hK": "0x1e7d0b542666f0fbb259e92ab163430a8342749f0d7f29b1856822caea54e311",
+       "attestationsDigest": "0x16678ebe4fd9898613d5079cca061b04e7ffff39704c3b16adb6d6a1d0cd36e1",
+       "docsDigest": "0x072998d0adfd0d11703930e90c9bbbd1e2e9a5f3da895e7137a56fa75ed3174c",
+       "docTypes": [
+        "House Bill of Lading",
+        "Telex release",
+        "Commercial invoice"
+       ],
+       "committedAt": "2026-12-18T02:32:35.097Z"
+      },
+      "result": {
+       "signature_prefix": "eyaQhSim9Y6kMewOlsf1jWTU\u2026",
+       "alg": "ECDSA-P256-SHA256"
+      }
+     },
+     {
+      "at": "2026-12-18T02:32:35.197Z",
+      "node": "payee",
+      "milestone": "balance",
+      "method": "settle_invoice",
+      "params": {
+       "payment_hash": "0x2a964d65a38add58b8ad94bcd4a391cb6e303c435ba5e3ed96904552888de122",
+       "payment_preimage": "0x44d45eda99e07f647eac30cf66ef37242b9c7f3b553243d32f1da11a40b4e007"
+      },
+      "result": {
+       "ok": true,
+       "result": {}
+      }
+     },
+     {
+      "at": "2026-12-18T02:32:35.453Z",
+      "node": "payee",
+      "milestone": "balance",
+      "method": "get_invoice(settled)",
+      "params": {
+       "payment_hash": "0x2a964d65a38add58b8ad94bcd4a391cb6e303c435ba5e3ed96904552888de122"
+      },
+      "result": {
+       "status": "Paid"
+      }
+     },
+     {
+      "at": "2026-12-18T02:32:35.453Z",
+      "node": "payer",
+      "milestone": "balance",
+      "method": "get_payment(settled)",
+      "params": {
+       "payment_hash": "0x2a964d65a38add58b8ad94bcd4a391cb6e303c435ba5e3ed96904552888de122"
+      },
+      "result": {
+       "status": "Success",
+       "preimage": "0x44d45eda99e07f647eac30cf66ef37242b9c7f3b553243d32f1da11a40b4e007"
+      }
+     },
+     {
+      "at": "2026-12-18T02:32:35.456Z",
+      "node": "gateway",
+      "milestone": "balance",
+      "method": "cargo_gate_authorized",
+      "params": {
+       "orderId": "ord_5639103fd8de",
+       "paymentHash": "0x2a964d65a38add58b8ad94bcd4a391cb6e303c435ba5e3ed96904552888de122",
+       "invoiceStatus": "Paid",
+       "paymentStatus": "Success",
+       "preimageHashCheck": "passed"
+      },
+      "result": {
+       "authorizedAt": "2026-12-18T02:32:35.455Z"
+      }
+     },
+     {
+      "at": "2026-12-18T02:32:35.859Z",
+      "node": "gateway",
+      "milestone": "balance",
+      "method": "release_key(balance)",
+      "params": {
+       "orderId": "ord_5639103fd8de",
+       "msKey": "balance",
+       "hK": "0x1e7d0b542666f0fbb259e92ab163430a8342749f0d7f29b1856822caea54e311"
+      },
+      "result": {
+       "ok": true,
+       "releasedAt": "2026-12-18T02:32:35.859Z"
+      }
+     },
+     {
+      "at": "2026-12-18T02:32:36.443Z",
+      "node": "gateway",
+      "milestone": null,
+      "method": "telex_and_cargo_released",
+      "params": {
+       "orderId": "ord_5639103fd8de",
+       "paymentHash": "0x2a964d65a38add58b8ad94bcd4a391cb6e303c435ba5e3ed96904552888de122",
+       "signer": "Omar Farouk \u00b7 Crescent Freight (demo)",
+       "settlementReceipt": "0x44d45eda99e0\u20261a40b4e007"
+      },
+      "result": {
+       "releasedAt": "2026-12-18T02:32:36.443Z"
+      }
+     }
+    ],
+    "balances": [
+     {
+      "label": "order created (draft)",
+      "milestone": null,
+      "at": "2026-12-18T02:32:30.789Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 15950000000,
+       "remote_balance": 24050000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 24050000000,
+       "remote_balance": 15950000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      }
+     },
+     {
+      "label": "order accepted \u2014 hold invoices Open",
+      "milestone": null,
+      "at": "2026-12-18T02:32:31.301Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 15950000000,
+       "remote_balance": 24050000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 24050000000,
+       "remote_balance": 15950000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      }
+     },
+     {
+      "label": "held (Received \u2014 funds encumbered in TLC)",
+      "milestone": "deposit",
+      "at": "2026-12-18T02:32:31.471Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 15950000000,
+       "remote_balance": 24050000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 1200000000,
+       "pending_tlcs": 1
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 24050000000,
+       "remote_balance": 15950000000,
+       "offered_tlc_balance": 1200000000,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      }
+     },
+     {
+      "label": "held (Received \u2014 funds encumbered in TLC)",
+      "milestone": "deposit",
+      "at": "2026-12-18T02:32:31.646Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 15950000000,
+       "remote_balance": 24050000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 1200000000,
+       "pending_tlcs": 1
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 24050000000,
+       "remote_balance": 15950000000,
+       "offered_tlc_balance": 1200000000,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      }
+     },
+     {
+      "label": "settled (Paid \u2014 deposit released)",
+      "milestone": "deposit",
+      "at": "2026-12-18T02:32:33.726Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 17150000000,
+       "remote_balance": 22850000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 22850000000,
+       "remote_balance": 17150000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      }
+     },
+     {
+      "label": "held (Received \u2014 funds encumbered in TLC)",
+      "milestone": "balance",
+      "at": "2026-12-18T02:32:34.478Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 17150000000,
+       "remote_balance": 22850000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 2800000000,
+       "pending_tlcs": 1
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 22850000000,
+       "remote_balance": 17150000000,
+       "offered_tlc_balance": 2800000000,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      }
+     },
+     {
+      "label": "held (Received \u2014 funds encumbered in TLC)",
+      "milestone": "balance",
+      "at": "2026-12-18T02:32:34.609Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 17150000000,
+       "remote_balance": 22850000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 2800000000,
+       "pending_tlcs": 1
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 22850000000,
+       "remote_balance": 17150000000,
+       "offered_tlc_balance": 2800000000,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 1
+      }
+     },
+     {
+      "label": "settled (Paid \u2014 balance released)",
+      "milestone": "balance",
+      "at": "2026-12-18T02:32:35.455Z",
+      "payee": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 19950000000,
+       "remote_balance": 20050000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      },
+      "payer": {
+       "channel_id": "0x430f748e477bc5ce3f00d634ada15201007d37ebfdfd8ef942253543e6eef12f",
+       "channel_outpoint": "0xb04f39a843bbc7eb8f9917ce9f0cb669d459cea1ac7e6314c83bc0f4468b28c800000000",
+       "state": "ChannelReady",
+       "is_public": true,
+       "enabled": true,
+       "local_balance": 20050000000,
+       "remote_balance": 19950000000,
+       "offered_tlc_balance": 0,
+       "received_tlc_balance": 0,
+       "pending_tlcs": 0
+      }
+     }
+    ]
+   },
+   "errors": [],
+   "notional": {
+    "usdPerFibt": 1000,
+    "currency": "Fibt"
+   },
+   "links": {
+    "importer": "#/order/ord_5639103fd8de",
+    "supplierDesk": "#/order/ord_5639103fd8de/supplier",
+    "inspectorDesk": "#/order/ord_5639103fd8de/inspector",
+    "forwarderDesk": "#/order/ord_5639103fd8de/forwarder",
+    "proof": "#/proof"
+   },
+   "computed": {
+    "canAccept": false,
+    "canPayDeposit": false,
+    "canPayBalance": false,
+    "canCancel": false,
+    "bondSlashed": false
+   }
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "vouch-trade",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Hold-invoice settlement for off-platform purchase orders on CKB Fiber \u2014 deposit locked on inspection, balance locked on B/L + telex release, cargo gate tied to the settlement receipt.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "gateway": "node server/gateway.mjs",
+    "start": "node server/gateway.mjs",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.mjs",
+    "e2e": "node scripts/e2e.mjs"
+  },
+  "devDependencies": {
+    "@fontsource/fraunces": "^5.3.2",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/space-grotesk": "^5.3.1",
+    "playwright-core": "^1.66.1",
+    "vite": "^8.4.4"
+  },
+  "author": "Vouch Trade",
+  "homepage": "https://vouch-trade.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NSEVEjk0/vouch-trade.git"
+  },
+  "bugs": {
+    "url": "https://github.com/NSEVEjk0/vouch-trade/issues"
+  },
+  "keywords": [
+    "ckb",
+    "fiber",
+    "trade-finance",
+    "hold-invoice",
+    "escrow",
+    "purchase-order",
+    "webcrypto"
+  ],
+  "engines": {
+    "node": ">=22"
+  }
+}
